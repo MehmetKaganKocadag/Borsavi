@@ -12,7 +12,7 @@ ABD hisselerini haberleri ve resmi SEC bildirimleriyle takip eden, yapay zeka de
 - [x] Test seti ve etiketlerin onayı (`tests/news`)
 - [x] Prompt sürümleri (haber v1-v3, soru-cevap v1-v6) ve test sonuçları (`docs/prompt-gelistirme.md`)
 - [x] Bağımsız haber setinin etiketlenmesi ve ölçümü
-- [ ] Proje raporu
+- [x] Proje raporu: [PDF](docs/proje-raporu.pdf), [Word](docs/proje-raporu.docx)
 
 ## Kurulum
 
