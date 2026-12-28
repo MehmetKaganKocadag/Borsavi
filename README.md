@@ -1,6 +1,6 @@
 # Borsavi
 
-ABD hisselerini haberleri ve resmi SEC bildirimleriyle takip eden, yapay zeka destekli web uygulaması. Büyük dil modelleri ve prompt engineering dönem projesi.
+ABD hisselerini haberleri ve resmi SEC bildirimleriyle takip eden, yapay zeka destekli web uygulaması. İstanbul Üniversitesi-Cerrahpaşa, Prompt Engineering dersi dönem projesi.
 
 > Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.
 
