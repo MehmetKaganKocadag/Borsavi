@@ -31,6 +31,8 @@ npm run dev
 
 `check:api` her servise gerçek bir istek atar ve hangisinin çalıştığını gösterir.
 
+Windows'ta `.env` hazır olduktan sonra `borsavi-baslat.bat` dosyasına çift tıklamak yeterlidir: paketler eksikse kurar, uygulamayı başlatır ve http://localhost:3000 adresini tarayıcıda açar.
+
 ## Testler
 
 | Komut | Ne yapar |
