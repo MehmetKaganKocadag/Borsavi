@@ -1,0 +1,308 @@
+{
+  "AAPL": {
+    "quote": {
+      "price": 345.67,
+      "change": 3.24,
+      "changePercent": 0.9462,
+      "previousClose": 342.43,
+      "dayHigh": 345.83,
+      "dayLow": 342.6005,
+      "time": "2026-12-24T21:00:00.000Z"
+    },
+    "profile": {
+      "name": "Apple Inc.",
+      "exchange": "NASDAQ NMS - GLOBAL MARKET",
+      "industry": "Technology",
+      "marketCap": 5023339.422849,
+      "currency": "USD"
+    },
+    "metrics": {
+      "peRatio": 38.0052,
+      "netMargin": 27.6,
+      "yearHigh": 360.83,
+      "yearLow": 243.42,
+      "yearHighDate": "2026-11-13",
+      "yearLowDate": "2026-01-20",
+      "returns": {
+        "days5": 2.3419,
+        "monthToDate": -2.3531,
+        "weeks13": 2.9025,
+        "weeks26": 17.455,
+        "yearToDate": 27.15,
+        "weeks52": 26.2445
+      }
+    },
+    "news": [
+      {
+        "id": 144890494,
+        "headline": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+        "summary": "This Vanguard ETF has obliterated the S&P 500 since it was established in 2007.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=e6a25614c990f2891cd007bb209664ff0ff212b0e9e56c87cf502fb097c2c681",
+        "publishedAt": "2026-12-26T22:35:02.000Z"
+      },
+      {
+        "id": 144889887,
+        "headline": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+        "summary": "Taiwan Semiconductor might be the best AI stock you can buy.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=0dcb24e09efd6f4084cba586ea714e78fe9a352764f152962eb9ee2e8f178e40",
+        "publishedAt": "2026-12-26T20:35:02.000Z"
+      },
+      {
+        "id": 144888281,
+        "headline": "SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
+        "summary": "Retirees love SCHD for its steady payers, yet one lesser-known dividend fund quietly holds the market's biggest tech names and paid off over five years. Before switching, weigh the fee, the swings, and one surprising twist in the long-term record.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3e74623ab9bbb8ad4605f270eabfb9a0ff5fc60a5aae54ffdb2bdfef4d0128e2",
+        "publishedAt": "2026-12-26T17:33:15.000Z"
+      },
+      {
+        "id": 144888282,
+        "headline": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
+        "summary": "Both stocks are major holdings in Berkshire's portfolio, but the price tags tell very different stories.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=ff79e1f27400a4b3b9af51572010550cf8f9e00d7696691abb4624dc11aa0251",
+        "publishedAt": "2026-12-26T17:20:02.000Z"
+      },
+      {
+        "id": 144888283,
+        "headline": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
+        "summary": "The chip maker you remember from math class is quietly outrunning the biggest names in tech, while an AI giant that doubled its sales has little to show for it. So why does one look pricey and the other look cheap?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=705fb6a2fa700f56ad7e7a9f6fade91372f64509a08744ccb2eb14d29d7dd749",
+        "publishedAt": "2026-12-26T16:27:35.000Z"
+      }
+    ],
+    "filings": [
+      {
+        "accessionNumber": "0001140361-26-042798",
+        "form": "8-K",
+        "filedAt": "2026-11-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm"
+      },
+      {
+        "accessionNumber": "0000320193-26-000026",
+        "form": "10-K",
+        "filedAt": "2026-11-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      {
+        "accessionNumber": "0000320193-26-000024",
+        "form": "8-K",
+        "filedAt": "2026-11-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm"
+      },
+      {
+        "accessionNumber": "0000320193-26-000020",
+        "form": "10-Q",
+        "filedAt": "2026-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm"
+      },
+      {
+        "accessionNumber": "0000320193-26-000018",
+        "form": "8-K",
+        "filedAt": "2026-07-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000018/aapl-20260730.htm"
+      },
+      {
+        "accessionNumber": "0000320193-26-000013",
+        "form": "10-Q",
+        "filedAt": "2026-05-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm"
+      },
+      {
+        "accessionNumber": "0000320193-26-000011",
+        "form": "8-K",
+        "filedAt": "2026-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000011/aapl-20260430.htm"
+      },
+      {
+        "accessionNumber": "0001140361-26-015711",
+        "form": "8-K",
+        "filedAt": "2026-04-20",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm"
+      }
+    ]
+  },
+  "MSFT": {
+    "quote": {
+      "price": 466.63,
+      "change": 6.42,
+      "changePercent": 1.395,
+      "previousClose": 460.21,
+      "dayHigh": 466.88,
+      "dayLow": 462.58,
+      "time": "2026-12-24T21:00:00.000Z"
+    },
+    "profile": {
+      "name": "Microsoft Corporation",
+      "exchange": "NASDAQ NMS - GLOBAL MARKET",
+      "industry": "Technology",
+      "marketCap": 3465285.099239,
+      "currency": "USD"
+    },
+    "metrics": {
+      "peRatio": 24.2955,
+      "netMargin": 41.17,
+      "yearHigh": 559.15,
+      "yearLow": 349.2,
+      "yearHighDate": "2026-11-04",
+      "yearLowDate": "2026-06-25",
+      "returns": {
+        "days5": 3.2025,
+        "monthToDate": -4.2221,
+        "weeks13": -6.286,
+        "weeks26": 24.7874,
+        "yearToDate": -3.5131,
+        "weeks52": -4.383
+      }
+    },
+    "news": [
+      {
+        "id": 144890494,
+        "headline": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+        "summary": "This Vanguard ETF has obliterated the S&P 500 since it was established in 2007.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=e6a25614c990f2891cd007bb209664ff0ff212b0e9e56c87cf502fb097c2c681",
+        "publishedAt": "2026-12-26T22:35:02.000Z"
+      },
+      {
+        "id": 144888942,
+        "headline": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+        "summary": "One rule guided his retirement investing, and an index fund broke it without a single click from him. Before he cashes out in protest, the tax and Medicare consequences of the obvious escape route deserve a hard look.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=40ac8dbcbf301b322f053334f32da49d0c179c29159b5ab1035b9078ebce9266",
+        "publishedAt": "2026-12-26T19:03:41.000Z"
+      },
+      {
+        "id": 144888281,
+        "headline": "SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
+        "summary": "Retirees love SCHD for its steady payers, yet one lesser-known dividend fund quietly holds the market's biggest tech names and paid off over five years. Before switching, weigh the fee, the swings, and one surprising twist in the long-term record.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3e74623ab9bbb8ad4605f270eabfb9a0ff5fc60a5aae54ffdb2bdfef4d0128e2",
+        "publishedAt": "2026-12-26T17:33:15.000Z"
+      },
+      {
+        "id": 144888292,
+        "headline": "Paychex (PAYX) Brings WISE Workforce Intelligence Into More Everyday AI Tools",
+        "summary": "Paychex (NasdaqGS:PAYX) reported that its AI-powered WISE workforce intelligence engine is now available on Claude and Microsoft 365 Copilot. The company said customers can access WISE insights directly inside supported chat interfaces to query and organize workforce data. Paychex described the broader rollout as part of its effort to extend workforce analytics tools into clients' existing productivity platforms. The new WISE integrations with Claude and Microsoft 365 Copilot are only one...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=32cc41b5d85aae1c9c766740dd37a05d4f85c5afa77ff92e74d275cbb51605f0",
+        "publishedAt": "2026-12-26T17:08:55.000Z"
+      },
+      {
+        "id": 144888294,
+        "headline": "Seagate Could Be Sitting on a Major Opportunity as AI Drives Demand for Data Storage",
+        "summary": "Seagate posted record margins and a streak of earnings beats, yet its stock sits nearly half off its high after a brutal quarter. Is the market missing something in those sold-out contracts, or are the risks bigger than they look?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=21f6face779efae2d50690bee1833df05f85459c3ff5951d19abaf637bfef907",
+        "publishedAt": "2026-12-26T17:04:03.000Z"
+      }
+    ],
+    "filings": [
+      {
+        "accessionNumber": "0001193125-26-492053",
+        "form": "8-K",
+        "filedAt": "2026-12-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
+      },
+      {
+        "accessionNumber": "0001193125-26-448357",
+        "form": "8-K",
+        "filedAt": "2026-11-05",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm"
+      },
+      {
+        "accessionNumber": "0001193125-26-447173",
+        "form": "8-K",
+        "filedAt": "2026-11-04",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm"
+      },
+      {
+        "accessionNumber": "0001193125-26-436149",
+        "form": "8-K",
+        "filedAt": "2026-10-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm"
+      },
+      {
+        "accessionNumber": "0001193125-26-436133",
+        "form": "10-Q",
+        "filedAt": "2026-10-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+      },
+      {
+        "accessionNumber": "0001193125-26-436122",
+        "form": "8-K",
+        "filedAt": "2026-10-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm"
+      },
+      {
+        "accessionNumber": "0001193125-26-380280",
+        "form": "8-K",
+        "filedAt": "2026-09-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965d8k.htm"
+      },
+      {
+        "accessionNumber": "0001193125-26-323660",
+        "form": "10-K",
+        "filedAt": "2026-07-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+      }
+    ]
+  },
+  "QQQ": {
+    "metrics": {
+      "peRatio": null,
+      "netMargin": null,
+      "yearHigh": 762.86,
+      "yearLow": 555.6,
+      "yearHighDate": "2026-10-06",
+      "yearLowDate": "2026-03-30",
+      "returns": {
+        "days5": 0.4337,
+        "monthToDate": 3.4475,
+        "weeks13": -8.1312,
+        "weeks26": -4.5975,
+        "yearToDate": 10.83,
+        "weeks52": 9.1212
+      }
+    }
+  },
+  "SPY": {
+    "metrics": {
+      "peRatio": null,
+      "netMargin": null,
+      "yearHigh": 781.62,
+      "yearLow": 629.28,
+      "yearHighDate": "2026-10-06",
+      "yearLowDate": "2026-03-30",
+      "returns": {
+        "days5": 1.7652,
+        "monthToDate": 0.9974,
+        "weeks13": -3.5129,
+        "weeks26": 0.9065,
+        "yearToDate": 8.5509,
+        "weeks52": 7.2207
+      }
+    }
+  },
+  "TSLA": {
+    "metrics": {
+      "peRatio": 483.0712,
+      "netMargin": 3.11,
+      "yearHigh": 490.9,
+      "yearLow": 297.38,
+      "yearHighDate": "2025-12-24",
+      "yearLowDate": "2026-07-29",
+      "returns": {
+        "days5": 0.0483,
+        "monthToDate": -4.8848,
+        "weeks13": 4.1223,
+        "weeks26": 3.121,
+        "yearToDate": -12.4967,
+        "weeks52": -18.9287
+      }
+    }
+  }
+}

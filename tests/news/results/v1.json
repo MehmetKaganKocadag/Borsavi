@@ -1,0 +1,853 @@
+{
+ "version": "v1",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-27",
+ "runs": [
+  {
+   "TSLA-144888283": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haber genel teknoloji hisselerini ve hesap makinesi üreticisi bir çip şirketini konu almakta olup Tesla'dan bahsetmemektedir.",
+    "impact": "neutral",
+    "summary": "Bazı eski çip şirketleri teknoloji sektöründeki büyük isimleri geride bırakmaktadır."
+   },
+   "TSLA-144851397": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Tesla'nın ilk Cybercab teslimatını konu almaktadır.",
+    "impact": "positive",
+    "summary": "Tesla, otonom sürüş girişimlerinde önemli bir kilometre taşını tamamlayarak ilk Cybercab'i özel bir bireye teslim etti."
+   },
+   "TSLA-144846423": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Tesla'nın Avrupa'daki momentumunu, Almanya'nın onayını ve hisse değerlemesini ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Almanya'nın onayının şirkete yıllık yaklaşık 250 milyon euro ekleyebileceği ancak 2029 kazanç çarpanının yüksek göründüğü belirtilmektedir."
+   },
+   "TSLA-144815238": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Haber Tesla'nın CEO'su Elon Musk'ın geçmişteki yapay zeka tartışmalarını ve OpenAI'ın kurulmasını konu almaktadır.",
+    "impact": "neutral",
+    "summary": "Elon Musk, Larry Page ile yaşadığı bir tartışmanın kendisini OpenAI'ı kurmaya yönlendirdiğini belirtti."
+   },
+   "TSLA-144815371": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Tesla'nın Tam Otonom Sürüş (FSD) sisteminin son güncellemesini ve AB onayını değerlendirmektedir.",
+    "impact": "positive",
+    "summary": "Ross Gerber Tesla'nın FSD v15 güncellemesini övse de sistemin henüz tamamen otonom olmadığını vurguladı."
+   },
+   "AAPL-144867202": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Analist raporu doğrudan şirketin yapay zeka planlarını ve hisse hedefini ele almaktadır.",
+    "impact": "positive",
+    "summary": "Bir analist Apple hisselerini yapay zeka alanındaki büyüme potansiyeli nedeniyle olumlu değerlendirmiştir."
+   },
+   "AAPL-144862850": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Haber Meta'nın akıllı gözlük satışlarıyla ilgilidir ancak Apple için çok az etkisi olacağı belirtilmiştir.",
+    "impact": "neutral",
+    "summary": "Mahkeme Meta'nın akıllı gözlük satışlarını durdurma kararı alırken, uzmanlar bu durumun Apple'ı neredeyse hiç etkilemeyeceğini öngörmektedir."
+   },
+   "AAPL-144825954": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "İçerik doğrudan şirketin hisse senedi performansını ve piyasa konumunu ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Apple'ın 2026 yılının en iyi performans gösteren Muhteşem Yedi hissesi olma yolunda ilerlediği belirtilmektedir."
+   },
+   "AAPL-144813632": {
+    "no": 4,
+    "relevance": "none",
+    "reason": "Haberdeki Appl Group, Apple Inc. şirketiyle aynı kuruluş değildir ve farklı bir konuyu ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Appl Group enerji altyapısı yatırımları kapsamında bir batarya siparişi vermiştir."
+   },
+   "AAPL-144788270": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber doğrudan iPhone kullanıcılarını hedef alan güvenlik açıklarını ve korsanlık risklerini konu almaktadır.",
+    "impact": "negative",
+    "summary": "Bir siber güvenlik firması, iPhone kullanıcılarını çevrimiçi cüzdanları hedef alan korsanlık girişimlerine karşı uyarmıştır."
+   },
+   "JPM-144876295": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "JPMorgan'in Kinexys blokzinciri platformunu Japonya'daki bankalara genişletmesi şirketin operasyonel kapsamını doğrudan etkilemektedir.",
+    "impact": "positive",
+    "summary": "JPMorgan, Kinexys blokzincir tabanlı ödeme platformunu Japon bankalarının kullanımına açarak şirketlerin 7/24 sınır ötesi transfer yapmasını sağlamaktadır."
+   },
+   "JPM-144820260": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Haberde şirket yalnızca konferansa ev sahipliği yapan taraf olarak anılmaktadır.",
+    "impact": "neutral",
+    "summary": "First Tracks Biotherapeutics, 45. Yıllık J.P. Morgan Sağlık Konferansı'nda sunum yapacağını duyurmuştur."
+   },
+   "JPM-144814664": {
+    "no": 3,
+    "relevance": "indirect",
+    "reason": "Karar en büyük bankaların sermaye ek ücretlerini kapsamaktadır ancak şirketten doğrudan bahsedilmemektedir.",
+    "impact": "neutral",
+    "summary": "Fed, en büyük bankalar için sermaye ek ücretlerinin 2027 yılı boyunca 2026 seviyelerinde kalacağını açıklamıştır."
+   },
+   "JPM-144768259": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Adalet Bakanlığı'nın hazırladığı raporda şirketin doğrudan adının geçmesi banka hisseleri üzerinde baskı yaratabilecek bir durumdur.",
+    "impact": "negative",
+    "summary": "Trump'ın Adalet Bakanlığı, hazırladığı bir raporda JPMorgan'ı da bankacılıktan çıkarma iddialarıyla ilgili olarak adlandırmıştır."
+   },
+   "JPM-144622882": {
+    "no": 5,
+    "relevance": "indirect",
+    "reason": "Haber Cloudflare hissesiyle ilgilidir ve JPMorgan yalnızca analist değerlendirmesi yapan kurum olarak geçmektedir.",
+    "impact": "neutral",
+    "summary": "JPMorgan, Cloudflare için hedef fiyatını yükseltirken hissenin yüzde 40'a yakın yükselebileceğini öngörmüştür."
+   },
+   "NVDA-144887676": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Haber, Nvidia'nın işlemci platformlarının Caterpillar iş makinelerine entegre edilmesini konu almaktadır.",
+    "impact": "positive",
+    "summary": "Caterpillar, küresel pazarlar için yapay zeka destekli ve otonom iş makineleri geliştirmek amacıyla Nvidia ile işbirliğini genişletmiştir."
+   },
+   "NVDA-144886230": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haber tamamen Anthropic şirketi ve hisseleri ile ilgilidir, Nvidia'dan bahsetmemektedir.",
+    "impact": "neutral",
+    "summary": "Analistler, Anthropic hisselerinin gelecekteki olumlu ve olumsuz fiyat tahminlerini değerlendirmektedir."
+   },
+   "NVDA-144879389": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Nvidia çipleri satın alan bir bulut firmasını ve bu konudaki incelemeleri içermektedir.",
+    "impact": "neutral",
+    "summary": "Singapur merkezli bir bulut firmasının milyarlarca dolarlık Nvidia çip alımı inceleme altına alınmıştır."
+   },
+   "NVDA-144875315": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Nvidia'nın gelir artışını, hisse performansını ve piyasa değerlemesini ele almaktadır.",
+    "impact": "positive",
+    "summary": "Nvidia hisseleri yılbaşından bu yana düşüş yaşasa da, şirket gelirini iki katına çıkararak yatırımcılar için daha uygun bir değerleme sunmaktadır."
+   },
+   "NVDA-144873116": {
+    "no": 5,
+    "relevance": "indirect",
+    "reason": "Haber gelişmiş çip ihracat kontrollerini ve Çin ile ilgili politikaları kapsadığı için Nvidia'yı dolaylı yoldan ilgilendirmektedir.",
+    "impact": "neutral",
+    "summary": "Başkan Donald Trump, gelişmiş çiplerin Çin'e ihracatını kısıtlayan tasarıyı imzalayacağını belirtirken, Çin ise karşı önlem alacağını taahhüt etmiştir."
+   },
+   "BA-144888307": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "UPS'in 20 adet Boeing 777 uçağı sipariş etmesi şirketin ticari faaliyetleriyle doğrudan ilgilidir.",
+    "impact": "positive",
+    "summary": "UPS, temettü ödemelerinin yanı sıra 20 adet Boeing 777 uçağı siparişi verdi."
+   },
+   "BA-144787276": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Haber, Boeing'in 777X modeli için motor sorununu çözmesinin düzenleyici onay açısından kritik olduğunu belirtmektedir.",
+    "impact": "positive",
+    "summary": "Boeing, 777X jetinin onay ve teslimatları için GE motor sorununu çözmenin kritik olduğunu açıkladı."
+   },
+   "BA-144642623": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber BAE Systems şirketi ile ilgili olup Boeing ile herhangi bir bağı bulunmamaktadır.",
+    "impact": "neutral",
+    "summary": "BAE Systems, NAWCAD WOLF programı için ana yüklenici olarak seçildi."
+   },
+   "BA-144641030": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Haber, NASA'nın Boeing Starliner kapsülünün 2027 yılındaki kargo uçuşu planını ve yaşanan süreci ele almaktadır.",
+    "impact": "neutral",
+    "summary": "NASA, tasarımları test etmek ve kargo taşımak amacıyla Ocak 2027'de mürettebatsız bir Boeing Starliner-1 fırlatması planlıyor."
+   },
+   "BA-144607897": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Vietnam ile yapılan yeni ticaret anlaşması kapsamında 20 adet Boeing uçağının satın alınacağı belirtilmektedir.",
+    "impact": "positive",
+    "summary": "ABD ve Vietnam arasında yapılan ticaret anlaşması çerçevesinde Vietnam 20 adet Boeing uçağı satın alacak."
+   },
+   "XOM-144816613": {
+    "no": 1,
+    "relevance": "indirect",
+    "reason": "Haber genel olarak benzin fiyatlarının maliyet bileşenlerini ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Kasım 2026'da ortalama benzin fiyatının büyük kısmının ham petrol maliyetinden oluştuğu belirtilmiştir."
+   },
+   "XOM-144784048": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Irak'ın şirketi zengin petrol kaynaklarıyla cezbetmeye çalıştığı ifade edilmektedir.",
+    "impact": "positive",
+    "summary": "Irak, OPEC ilişkilerinin bozulmasıyla birlikte Exxon ve Chevron'u petrol zenginlikleriyle çekmeye çalışmaktadır."
+   },
+   "XOM-144733056": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Exxon'un devasa bir sıvılaştırılmış doğalgaz yatırımı yaptığını ve hissenin yükseldiğini belirtmektedir.",
+    "impact": "positive",
+    "summary": "Exxon, henüz kargo sevkiyatı yapmayacak olan 14.5 milyar dolarlık bir doğalgaz tesisine yatırım yapmıştır."
+   },
+   "XOM-144601454": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Haber Chevron hisselerindeki düşüşü ve petrol fiyatlarının sektör genelindeki etkisini anlatmaktadır.",
+    "impact": "neutral",
+    "summary": "Petrol fiyatlarındaki düşüş, entegre petrol ve gaz şirketlerinin hisselerini aşağı çekmiştir."
+   },
+   "XOM-144504641": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber ExxonMobil'in Roraima bloğundaki arama faaliyetlerinin bölgesel bir anlaşmazlık nedeniyle belirsizlik yaşadığını aktarmaktadır.",
+    "impact": "negative",
+    "summary": "Guyana ve Venezuela arasındaki anlaşmazlık sürerken, ExxonMobil'in Roraima bloğundaki arama faaliyetleri belirsizlik içindedir."
+   },
+   "NKE-144865350": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haber tamamen NFL sporuna ve sözleşmelerine odaklandığı için şirketle doğrudan bir ilişkisi yoktur.",
+    "impact": "neutral",
+    "summary": "NFL menajeri Drew Rosenhaus ligin maç programı ve sözleşme yapısı hakkında değerlendirmelerde bulundu."
+   },
+   "NKE-144770107": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Koşu ayakkabısı pazarındaki genel trendlerden bahsetmesine rağmen spesifik olarak şirketi hedef almamaktadır.",
+    "impact": "neutral",
+    "summary": "Koşu ayakkabısı sektörü büyüme gösterse de Wall Street bu alandaki bazı şirketlerin hisse performansına temkinli yaklaşıyor."
+   },
+   "NKE-144732106": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber doğrudan şirketin mali sonuçlarını ve Çin pazarındaki satış düşüşünü konu almaktadır.",
+    "impact": "negative",
+    "summary": "Çin liderliğindeki satış düşüşü ve ikinci çeyrek gelirinin 11 milyar dolara gerilemesi nedeniyle şirket hisseleri yüzde 4 düştü."
+   },
+   "NKE-144745808": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Analist raporu doğrudan şirket hisselerini ve fiyat hedefi güncellemelerini içermektedir.",
+    "impact": "neutral",
+    "summary": "RBC Capital, şirket hisseleri için sektörel performans notunu yineleyerek 40 dolarlık fiyat hedefini korudu."
+   },
+   "NKE-144697431": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Açıklanan finansal veriler doğrudan şirketin çeyreklik kazanç ve gelir sonuçlarıyla ilgilidir.",
+    "impact": "positive",
+    "summary": "Şirket, Kasım 2026'da sona eren çeyrekte kazanç tahminlerini geride bırakmayı başardı."
+   },
+   "PFE-144632949": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Haber, Pfizer'ın ELREXFIO tedavisi için yürüttüğü Faz 3 klinik çalışmalarını ve 2027 etiket genişletme hedefini doğrudan konu almaktadır.",
+    "impact": "positive",
+    "summary": "Pfizer, çoklu miyelom tedavisi ELREXFIO için iki Faz 3 çalışmasının başarıyla tamamlandığını ve 2027 yılında ABD'de etiket genişletme başvurusunda bulunmayı hedeflediğini açıkladı."
+   },
+   "PFE-144623085": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Haber, doğrudan Pfizer'ın 2027 mali görünümünü, patent sürelerinin bitiş maliyetlerini ve kazanç beklentilerini ele almaktadır.",
+    "impact": "negative",
+    "summary": "Pfizer, patent sürelerinin sona ermesi ve COVID-19 ürün satışlarındaki düşüş nedeniyle 2027 yılı düzeltilmiş kazançlarının beklentilerin altında kalacağını öngörüyor."
+   },
+   "PFE-144507885": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber tamamen diğer iki şirket olan D-Wave Quantum ve Rigetti Computing hakkındadır ve Pfizer ile ilgili hiçbir bilgi içermez.",
+    "impact": "neutral",
+    "summary": "D-Wave ve Rigetti şirketlerinin finansal durumları ve nakit yakma oranları karşılaştırılmaktadır."
+   },
+   "PFE-144505360": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Haber Medicus Pharma şirketine odaklansa da Pfizer destekli bir kanser ilacı stratejisinden bahsettiği için şirketi dolaylı olarak ilgilendirmektedir.",
+    "impact": "neutral",
+    "summary": "Medicus Pharma, yatırımcı etkinliğinde Pfizer destekli araştırma aşamasındaki kanser ilacı stratejisini ve gelişim planlarını sunacak."
+   },
+   "PFE-144504580": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber, HSBC analistlerinin Pfizer hissesi için yaptığı not artırımını ve hedef fiyat güncellemesini doğrudan içermektedir.",
+    "impact": "positive",
+    "summary": "HSBC analisti, Pfizer hissesini Tut seviyesinden Al seviyesine yükselterek hedef fiyatını 35 dolara çıkardı."
+   }
+  },
+  {
+   "AAPL-144867202": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Analistin Apple'ın yapay zeka planları ve iPhone işi üzerine olumlu büyüme beklentilerini paylaşması hisse performansını doğrudan ilgilendirmektedir.",
+    "impact": "positive",
+    "summary": "Bir analist Apple'ın yapay zeka ve iPhone gelirleri sayesinde büyüyeceğini belirterek hisse hedefini yükseltmiştir."
+   },
+   "AAPL-144862850": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Haber Meta'nın akıllı gözlük satışlarının durdurulmasıyla ilgilidir ve Apple üzerinde çok az etki veya hiç etki yaratmayacağı belirtilmiştir.",
+    "impact": "neutral",
+    "summary": "Hollanda mahkemesi Meta'nın akıllı gözlük satışlarını durdurma kararı alırken, uzmanlar bu durumun Apple'ı neredeyse hiç etkilemeyeceğini öngörmektedir."
+   },
+   "AAPL-144825954": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Apple'ın Muhteşem Yedili içindeki hisse performansı doğrudan şirketin piyasa konumunu ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Apple'ın 2026 yılının en iyi performans gösteren Muhteşem Yedili hissesi olma yolunda ilerlediği ve geçmişte bu liderliğin ardından nasıl bir hareket sergilediği incelenmektedir."
+   },
+   "AAPL-144813632": {
+    "no": 4,
+    "relevance": "none",
+    "reason": "Haberdeki Appl Group şirketi Apple Inc. ile aynı kurum değildir ve tamamen farklı bir sektörel faaliyeti konu almaktadır.",
+    "impact": "neutral",
+    "summary": "Appl Group, güneş enerjisini depolamak amacıyla ADS-TEC Energy'den 5 MWh batarya siparişi vermiştir."
+   },
+   "AAPL-144788270": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Siber güvenlik uyarısının doğrudan iPhone kullanıcılarını hedef alması şirketin ürün güvenliği açısından ilgilidir.",
+    "impact": "negative",
+    "summary": "Bir siber güvenlik firması, iPhone kullanıcılarını çevrimiçi cüzdanları hedef alan açıklar konusunda uyararak önlem almalarını istemiştir."
+   },
+   "TSLA-144888283": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haber genel teknoloji hisselerinden bahsetmekte olup doğrudan Tesla şirketine değinmemektedir.",
+    "impact": "neutral",
+    "summary": "Bir çip üreticisi teknoloji dünyasındaki diğer büyük isimleri geride bırakmaktadır."
+   },
+   "TSLA-144851397": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Tesla'nın ilk Cybercab teslimatını konu almaktadır.",
+    "impact": "positive",
+    "summary": "Tesla, otonom sürüş girişimlerinde önemli bir aşama kaydederek ilk Cybercab aracını özel bir kişiye teslim etmiştir."
+   },
+   "TSLA-144846423": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Tesla'nın Avrupa'daki büyümesini ve değerlemesini ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Almanya'nın sürücü destek onayının yıllık yaklaşık 250 milyon euro ekleyebileceği, ancak 2029 kazanç çarpanının yüksek göründüğü belirtilmiştir."
+   },
+   "TSLA-144815238": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Haber Tesla CEO'su Elon Musk'ın geçmişteki bir olayını ve OpenAI'ı kurma gerekçesini anlatmaktadır.",
+    "impact": "neutral",
+    "summary": "Elon Musk, Larry Page ile yaşadığı bir yapay zeka tartışmasının OpenAI'ı kurmasında etkili olduğunu belirtmiştir."
+   },
+   "TSLA-144815371": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Tesla'nın FSD yazılım güncellemelerini ve Avrupa'daki onayını değerlendirmektedir.",
+    "impact": "positive",
+    "summary": "Ross Gerber Tesla'nın FSD v15 sürümünü övmüş ancak sistemin henüz tam anlamıyla otonom olmadığını vurgulamıştır."
+   },
+   "NVDA-144887676": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Haber, Nvidia'nın bilgi işlem platformlarının Caterpillar makinelerine entegre edilmesini ve iş birliğinin genişletilmesini konu almaktadır.",
+    "impact": "positive",
+    "summary": "Caterpillar, yapay zeka destekli ve otonom inşaat ekipmanları geliştirmek için NVIDIA ile iş birliğini genişletmiştir."
+   },
+   "NVDA-144886230": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haber Anthropic şirketine odaklanmakta olup metinde Nvidia'dan bahsedilmemektedir.",
+    "impact": "neutral",
+    "summary": "Analistler, yapay zeka alanında faaliyet gösteren bir başka hisse senedi için fiyat beklentilerini değerlendirmektedir."
+   },
+   "NVDA-144879389": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber, Singapurlu bir bulut firmasının milyarlarca dolarlık Nvidia çipi satın almasını ve buna yönelik incelemeleri ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Singapurlu bir bulut firmasının Nvidia'dan yüklü miktarda çip satın alması ve bir senatörün Nvidia'dan vergi yanıtları talep etmesi haber konusu olmuştur."
+   },
+   "NVDA-144875315": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Nvidia'nın hisse senedi performansını, gelir artışını ve değerleme oranlarını incelemektedir.",
+    "impact": "positive",
+    "summary": "Nvidia hisseleri bu yıl düşüş yaşasa da, şirketin gelirleri neredeyse iki katına çıkmış ve yatırımcılar için gelir başına düşen maliyet azalmıştır."
+   },
+   "NVDA-144873116": {
+    "no": 5,
+    "relevance": "indirect",
+    "reason": "Haber ileri düzey çip ihracat kontrollerini ve Çin ile ilgili politikaları tartıştığı için yarı iletken sektörünü dolaylı yoldan ilgilendirmektedir.",
+    "impact": "neutral",
+    "summary": "Başkan Trump, gelişmiş çiplerin Çin'e ihracatını kısıtlayan yasa tasarısını imzalayacağını belirtirken, Çin bu duruma karşı tedbir alacağını taahhüt etmiştir."
+   },
+   "BA-144888307": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "UPS'in 20 adet Boeing 777 uçağı sipariş etmesi şirketin ticari faaliyetleriyle doğrudan ilgilidir.",
+    "impact": "positive",
+    "summary": "UPS, temettü ödemelerinin yanı sıra 20 adet Boeing 777 siparişi verdi."
+   },
+   "BA-144787276": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Haber, Boeing'in 777X modelinin onay ve teslimat süreçleri için motor sorunlarının çözümünün kritik olduğunu belirtmektedir.",
+    "impact": "positive",
+    "summary": "Boeing, 777X jetinin onay süreci ve teslimatları için GE motor sorunlarının giderilmesinin kritik olduğunu açıkladı ve hisseleri yükseldi."
+   },
+   "BA-144642623": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber tamamen BAE Systems şirketiyle ilgilidir ve Boeing'den bahsetmemektedir.",
+    "impact": "neutral",
+    "summary": "BAE Systems, NAWCAD WOLF IC2&IS Kitting programı için ana yüklenici olarak seçildi."
+   },
+   "BA-144641030": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Haber, Boeing'in Starliner kapsülünün görev takvimini ve yaşanan sorunları ele almaktadır.",
+    "impact": "neutral",
+    "summary": "NASA, tasarımı yeniden test etmek ve kargo taşımak için Ocak 2027'de insansız bir Boeing Starliner-1 fırlatması planlıyor."
+   },
+   "BA-144607897": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Vietnam ile yapılan ticaret anlaşması kapsamında Boeing'den uçak satın alınacak olması şirketin satışlarını doğrudan etkiler.",
+    "impact": "positive",
+    "summary": "ABD ve Vietnam arasında varılan ticaret anlaşması çerçevesinde Vietnam 20 adet Boeing uçağı satın alacak."
+   },
+   "PFE-144632949": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Pfizer'in kanser ilaci ELREXFIO icin yaptigi faz 3 klinik calisma basarilari ve etiket genisletme hedefi dogrudan sirketi ilgilendirmektedir.",
+    "impact": "positive",
+    "summary": "Pfizer, coklu miyelom tedavisi ELREXFIO'nun iki faz 3 calismasinin basariyla sonuclandigini ve 2027 yilinda ABD'de etiket genisletme basvurusunda bulunacagini acikladi."
+   },
+   "PFE-144623085": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Sirketin gelecege yonelik 2027 mali beklentileri, patent dususleri ve dusen satislar nedeniyle dogrudan Pfizer'in finansal durumunu etkilemektedir.",
+    "impact": "negative",
+    "summary": "Pfizer, yaklasan patent surelerinin dolmasi ve dusen COVID-19 urun satislari nedeniyle 2027 yili duzeltilmis kazanc beklentisinin piyasa beklentilerinin altinda kalacagini duyurdu."
+   },
+   "PFE-144507885": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber tamamen farkli iki sirket olan D-Wave Quantum ve Rigetti Computing hakkinda oldugundan Pfizer ile ilgisi bulunmamaktadir.",
+    "impact": "neutral",
+    "summary": "Haber, 2027 yili icin D-Wave Quantum ve Rigetti Computing hisselerinin finansal durumlarini ve nakit yakma oranlarini karsilastirmaktadir."
+   },
+   "PFE-144505360": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Haber Medicus Pharma'nin Pfizer destekli kanser ilaci stratejisini ele aldigi icin Pfizer'i dolayli yoldan ilgilendirmektedir.",
+    "impact": "neutral",
+    "summary": "Medicus Pharma, bir yatirimci sunumunda Pfizer destekli arastirma asamasindaki kanser ilaci stratejisini ve gelistirme planlarini aciklayacaktir."
+   },
+   "PFE-144504580": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Analist raporu ve not artirimi dogrudan Pfizer hisselerini hedef almaktadir.",
+    "impact": "positive",
+    "summary": "HSBC analisti Pfizer'in notunu tut seviyesinden al seviyesine yukselterek fiyat hedefini 35 dolara cikardi."
+   },
+   "JPM-144876295": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "JPMorgan, Kinexys blokzinciri platformunu Japon bankalarına ve kurumsal müşterilerine genişletmektedir.",
+    "impact": "positive",
+    "summary": "JPMorgan Chase, Kinexys blokzinciri tabanlı ödeme ve sınır ötesi transfer hizmetlerini Japonya'daki bankaların kullanımına sunmaktadır."
+   },
+   "JPM-144820260": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Haber, JPMorgan'ın ev sahipliĿinde gerçekleştirilecek bir sağlık konferansındaki sunumla ilgilidir.",
+    "impact": "neutral",
+    "summary": "First Tracks Biotherapeutics yöneticisi, 45. Yıllık J.P. Morgan Sağlık Konferansı'nda sunum yapacağını duyurmuştur."
+   },
+   "JPM-144814664": {
+    "no": 3,
+    "relevance": "indirect",
+    "reason": "Fed kararı en büyük bankaları genel olarak etkilemektedir ancak doğrudan JPMorgan'a özel bir durum içermemektedir.",
+    "impact": "neutral",
+    "summary": "Federal Rezerv, en büyük bankalar için sermaye ek yükünün 2027 boyunca 2026 seviyelerinde kalacağını açıklamıştır."
+   },
+   "JPM-144768259": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Adalet Bakanlığı'nın hazırladığı raporda doğrudan JPMorgan'ın da adı geçmektedir.",
+    "impact": "negative",
+    "summary": "Trump'ın Adalet Bakanlığı tarafından yayımlanan bir raporda JPMorgan'ın adının geçmesi banka hisseleri üzerinde baskı oluşturmuştur."
+   },
+   "JPM-144622882": {
+    "no": 5,
+    "relevance": "indirect",
+    "reason": "Haber farklı bir şirketin hedef fiyat artışıyla ilgilidir ve JPMorgan bu bağlamda sadece analist faaliyetiyle anılmaktadır.",
+    "impact": "neutral",
+    "summary": "JPMorgan, Cloudflare hisseleri için hedef fiyatını yükseltirken, şirket hisselerinin ralli yapabileceği belirtilmiştir."
+   },
+   "XOM-144816613": {
+    "no": 1,
+    "relevance": "indirect",
+    "reason": "Haber genel olarak benzin fiyatlarının bileşenlerini ele almaktadır ancak ExxonMobil Holdings Corp (XOM) şirketine doğrudan atıfta bulunmamaktadır.",
+    "impact": "neutral",
+    "summary": "Kasım 2026'da ortalama galon fiyatı 3.82 dolar olan benzinin büyük kısmının ham petrole gittiği belirtilmektedir."
+   },
+   "XOM-144784048": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Haber, Irak'ın ExxonMobil Holdings Corp (XOM) şirketini petrol zenginlikleriyle çekmeye çalıştığını doğrudan konu almaktadır.",
+    "impact": "positive",
+    "summary": "Irak, OPEC ilişkileri bozulurken Exxon ve Chevron şirketlerini petrol zenginlikleriyle cezbetmeye çalışmaktadır."
+   },
+   "XOM-144733056": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber doğrudan ExxonMobil Holdings Corp (XOM) şirketinin milyarlarca dolarlık LNG yatırımını ve hisse senedi hareketini ele almaktadır.",
+    "impact": "positive",
+    "summary": "Exxon, beş yıl boyunca kargo sevkiyatı yapmayacak olan bir gaz tesisine 14.5 milyar dolarlık taahhütte bulunmuş ve hisseleri yükselmiştir."
+   },
+   "XOM-144601454": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Haber doğrudan Chevron şirketinin hisse düşüşünü ve genel entegre petrol sektörünü incelemektedir, ancak XOM şirketine özel bir odak yoktur.",
+    "impact": "neutral",
+    "summary": "Chevron hisseleri Cuma günü ham petrol fiyatlarının düşmesiyle gerilemiş ve alt sektördeki diğer şirketler de düşüş yaşamıştır."
+   },
+   "XOM-144504641": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber doğrudan ExxonMobil Holdings Corp (XOM) şirketinin Roraima bloğundaki arama faaliyetlerini ve yaşanan bölgesel anlaşmazlığı konu almaktadır.",
+    "impact": "negative",
+    "summary": "Guyana ile Venezuela arasındaki anlaşmazlık nedeniyle ExxonMobil'in Roraima bloğundaki arama çalışmaları belirsizlik içindedir."
+   },
+   "NKE-144865350": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haber tamamen NFL sözleşmeleri ve programıyla ilgilidir ve şirketle doğrudan bir bağı yoktur.",
+    "impact": "neutral",
+    "summary": "NFL menajeri Drew Rosenhaus tatil maçları ve oyuncu sözleşmeleri hakkında değerlendirmelerde bulundu."
+   },
+   "NKE-144770107": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Koşu ayakkabısı sektöründeki genel büyümeden bahsettiği için şirketi dolaylı olarak ilgilendirir.",
+    "impact": "neutral",
+    "summary": "Koşu ayakkabısı sektörü büyüme gösterse de bu durum Wall Street'teki bazı şirket hisselerine aynı şekilde yansımadı."
+   },
+   "NKE-144732106": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber doğrudan şirketin gelirlerindeki düşüşü ve CEO'nun açıklamalarını konu almaktadır.",
+    "impact": "negative",
+    "summary": "Çin merkezli satış düşüşleri nedeniyle geliri azalan şirketin hisseleri yüzde 4 oranında geriledi."
+   },
+   "NKE-144745808": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Haber doğrudan şirket hisseleri için belirlenen hedef fiyatı ve analist değerlendirmesini içermektedir.",
+    "impact": "neutral",
+    "summary": "RBC Capital analisti Piral Dadhania, şirket hissesi için mevcut notunu koruyarak 40 dolarlık hedef fiyatını yineledi."
+   },
+   "NKE-144697431": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber doğrudan şirketin ikinci çeyrek kazanç ve gelir tahminlerine ilişkin sonuçları açıklamaktadır.",
+    "impact": "positive",
+    "summary": "Şirket, Kasım 2026'da sona eren çeyrekte kazanç tahminlerini geride bırakmayı başardı."
+   }
+  },
+  {
+   "JPM-144876295": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "JPMorgan sirketi Kinexys blokzinciri platformunu Japonya daki bankalara genisletmektedir.",
+    "impact": "positive",
+    "summary": "JPMorgan, Kinexys blokzinciri tabanli odeme platformunu Japonya daki bankalarin kullanimina acmistir."
+   },
+   "JPM-144820260": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Haber, sirketin duzenledigi bir saglik konferansinda baska bir sirketin sunum yapacagini belirtmektedir.",
+    "impact": "neutral",
+    "summary": "First Tracks Biotherapeutics, J.P. Morgan Saglik Konferansi nda sunum yapacagini duyurmustur."
+   },
+   "JPM-144814664": {
+    "no": 3,
+    "relevance": "indirect",
+    "reason": "Fed karari en buyuk bankalarin sermaye ek ucretlerini kapsamakta olup sirketi dolayli olarak ilgilendirmektedir.",
+    "impact": "neutral",
+    "summary": "Fed, en buyuk bankalar icin sermaye ek ucretinin 2027 boyunca 2026 seviyelerinde kalacagini aciklamistir."
+   },
+   "JPM-144768259": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Adalet Bakanligi nin hazirladigi raporda dogrudan JPMorgan adi gecmektedir.",
+    "impact": "negative",
+    "summary": "Adalet Bakanligi nin bankadan ciro etme raporunda JPMorgan ve diger bazi bankalar yer almistir."
+   },
+   "JPM-144622882": {
+    "no": 5,
+    "relevance": "indirect",
+    "reason": "Haber baska bir sirketle ilgilidir ve JPMorgan sadece hedef fiyat artirimi nedeniyle anilmaktadir.",
+    "impact": "neutral",
+    "summary": "JPMorgan bir sirket icin hedef fiyatini artirirken, diger bir kurum yapay zeka anlasmasinin kar marjlarini artiracagini belirtmistir."
+   },
+   "NVDA-144887676": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Haber, Nvidia'nın işlemci platformlarının Caterpillar iş makinelerine entegre edilmesini ve yapay zeka alanındaki ortaklığın genişletilmesini konu almaktadır.",
+    "impact": "positive",
+    "summary": "Caterpillar ve Nvidia, küresel pazarlar için yapay zeka destekli ve otonom inşaat ekipmanları geliştirmek üzere iş birliklerini genişletti."
+   },
+   "NVDA-144886230": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haber doğrudan Anthropic şirketini ve hisse değerlemelerini ele almaktadır, Nvidia ile ilgili herhangi bir bilgi içermemektedir.",
+    "impact": "neutral",
+    "summary": "Analistler, yapay zeka şirketi Anthropic'in hisse senedi değerinin 2027 sonuna kadar 90 ile 300 dolar arasında işlem görebileceğini öngörüyor."
+   },
+   "NVDA-144879389": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber, Singapur merkezli bir bulut firmasının milyarlarca dolarlık Nvidia çipi satın aldığını ve konunun senatörler tarafından incelendiğini belirtmektedir.",
+    "impact": "neutral",
+    "summary": "Singapur merkezli Megaspeed adlı bulut firmasının 2024-2025 yılları arasında 4.8 milyar dolarlık Nvidia çipi satın aldığı ve durumun incelendiği bildirildi."
+   },
+   "NVDA-144875315": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Haber, Nvidia'nın hisse senedi fiyatındaki değişimleri, gelir artışını ve değerleme oranlarını doğrudan ele almaktadır.",
+    "impact": "positive",
+    "summary": "Nvidia'nın gelirleri iki katına çıkmasına rağmen hisseleri yılbaşından bu yana yüzde 25 düşüş gösterdi ve analistler gelir başına ödenen bedelin ucuzladığına dikkat çekti."
+   },
+   "NVDA-144873116": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber, gelişmiş çip ihracat kısıtlamalarını ve Çin'e yönelik olası yasal düzenlemeleri ele alması nedeniyle Nvidia'nın çip satışlarını doğrudan ilgilendirmektedir.",
+    "impact": "negative",
+    "summary": "Başkan Donald Trump, gelişmiş çiplerin Çin'e ihracatını sıkılaştıran yasa tasarısını imzalayacağını belirtirken, Çin bu duruma karşı tedbir alacağını açıkladı."
+   },
+   "TSLA-144888283": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haber teknoloji sektöründeki diğer şirketlerden bahsetmekte olup doğrudan Tesla ile ilgili bir bilgi içermemektedir.",
+    "impact": "neutral",
+    "summary": "Matematik derslerinden bilinen bir çip üreticisi teknoloji devlerini geride bırakmaktadır."
+   },
+   "TSLA-144851397": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Tesla'nın ilk Cybercab teslimatını konu almaktadır.",
+    "impact": "positive",
+    "summary": "Tesla, otonom sürüş ve özerklik girişimlerinde önemli bir aşama kaydederek ilk Cybercab'i özel bir bireye teslim etti."
+   },
+   "TSLA-144846423": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Tesla'nın Avrupa'daki pazar durumunu ve değerlemesini ele almaktadır.",
+    "impact": "negative",
+    "summary": "Almanya'nın yardımlı sürüş onayı yıllık gelir potansiyeli yaratırken, 2029 kazanç çarpanı yüksek bulunarak derecesi düşürüldü."
+   },
+   "TSLA-144815238": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Haber Elon Musk'ın geçmişteki yapay zeka tartışmalarını ve OpenAI'ın kuruluşunu anlatmakta olup doğrudan Tesla operasyonlarıyla ilgili değildir.",
+    "impact": "neutral",
+    "summary": "Elon Musk, Larry Page ile yapay zeka üzerine yaşadığı bir tartışmanın OpenAI'ı kurmasında etkili olduğunu belirtmiştir."
+   },
+   "TSLA-144815371": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber Tesla'nın FSD yazılımının son güncellemesini ve AB onayını doğrudan değerlendirmektedir.",
+    "impact": "positive",
+    "summary": "Ross Gerber, Tesla'nın güncellenmiş FSD v15 sürümünü övmekle birlikte sistemin henüz tamamen otonom olmadığını belirtmiştir."
+   },
+   "AAPL-144867202": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Analistin yapay zeka planlarina ve iPhone isine duydugu guven sirketin gelecekteki buyume beklentilerini dogrudan desteklemektedir.",
+    "impact": "positive",
+    "summary": "Bir analist Apple hisseleri icin yuksek bir hedef fiyat belirleyerek sirketi yapay zeka alaninda avantajli gormustur."
+   },
+   "AAPL-144862850": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Haberin odak noktasi Meta olmasina ragmen uzman yorumu Apple'in da bu durumdan neredeyse hic etmeyecegini belirtmektedir.",
+    "impact": "neutral",
+    "summary": "Hollanda mahkemesinin Meta'nin akilli gozluk satislarini durdurma karari Apple'i onemli olcude etkilemeyecektir."
+   },
+   "AAPL-144825954": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber dogrudan Apple'in borsadaki performansini ve Muhtesem Yedi grubu icindeki konumunu ele almaktadir.",
+    "impact": "neutral",
+    "summary": "Apple 2026 yilinin en iyi performans gosteren Muhtesem Yedi hissesi olma yolunda ilerlemektedir."
+   },
+   "AAPL-144813632": {
+    "no": 4,
+    "relevance": "none",
+    "reason": "Haberdeki Appl Group adi gecen Apple Inc. sirketi ile ilgili degildir ve farkli bir kurulusu konu almaktadir.",
+    "impact": "neutral",
+    "summary": "Appl Group, gece vardiyalarini gunes enerjisiyle beslemek icin ADS-TEC Energy'den batarya siparisi vermistir."
+   },
+   "AAPL-144788270": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Guvenlik aciginin dogrudan iPhone kullanicilarini hedef almasi sirketin urun guvenligini dogrudan ilgilendirmektedir.",
+    "impact": "negative",
+    "summary": "Bir siber guvenlik sirketi iPhone kullanicilarini cevtirimici cuzdanlari hedef alan saldirilara karsi uyararak onlem almalarini istemistir."
+   },
+   "BA-144888307": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "UPS'in 20 adet Boeing 777 uçağı sipariş etmesi şirketin ticari faaliyetleriyle doğrudan ilgilidir.",
+    "impact": "positive",
+    "summary": "UPS, temettü ödemelerinin yanı sıra 20 adet Boeing 777 siparişi vermiştir."
+   },
+   "BA-144787276": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Haber, Boeing'in 777X modeli için gerekli olan motor sorununu ve onay sürecini doğrudan ele almaktadır.",
+    "impact": "positive",
+    "summary": "Boeing, 777X jetinin onay alabilmesi ve teslimatların başlaması için GE motor sorunlarının çözülmesinin kritik olduğunu belirtmiştir."
+   },
+   "BA-144642623": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber BAE Systems şirketinin sözleşmesi hakkındadır ve Boeing ile ilgili bir bilgi içermemektedir.",
+    "impact": "neutral",
+    "summary": "BAE Systems, NAWCAD WOLF Entegre Komuta, Kontrol ve İstihbarat Sistemleri Kitting programı için ana yüklenici olarak seçilmiştir."
+   },
+   "BA-144641030": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Haber, Boeing'in Starliner kapsülünün durumunu ve gelecek fırlatma planlarını doğrudan konu almaktadır.",
+    "impact": "neutral",
+    "summary": "NASA, kargo taşımak ve yeniden tasarımları test etmek amacıyla Ocak 2027'de insansız bir Boeing Starliner-1 fırlatması planlamaktadır."
+   },
+   "BA-144607897": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Vietnam ile yapılan ticaret anlaşması kapsamında 20 adet Boeing jetinin satın alınacak olması şirketi doğrudan ilgilendirir.",
+    "impact": "positive",
+    "summary": "ABD ile Vietnam arasında yapılan yeni ticaret anlaşması çerçevesinde Vietnam 20 adet Boeing uçağı satın alacaktır."
+   },
+   "NKE-144865350": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haber tamamen NFL sporuna ve oyuncu sözleşmelerine odaklanmakta olup Nike şirketinden bahsetmemektedir.",
+    "impact": "neutral",
+    "summary": "NFL menajeri Drew Rosenhaus, ligin maç takvimini ve sözleşme yapısını değerlendirdi."
+   },
+   "NKE-144770107": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Haber genel olarak koşu ayakkabısı sektöründeki büyümeden ve hisse performanslarından bahsettiği için Nike'ı dolaylı yoldan ilgilendirir.",
+    "impact": "neutral",
+    "summary": "Koşu ayakkabısı sektörü canlı olmasına rağmen, bu alanda büyüme gören bazı şirketlerin hisseleri bu yıl geride kaldı."
+   },
+   "NKE-144732106": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Nike'ın hisse düşüşünü, gelirlerindeki azalmayı ve Çin pazarındaki satış kayıplarını ele almaktadır.",
+    "impact": "negative",
+    "summary": "Nike hisseleri, ikinci çeyrek gelirlerinin yüzde 11 düşmesi ve Büyük Çin bölgesindeki satışların yüzde 29 azalması nedeniyle yüzde 4 düştü."
+   },
+   "NKE-144745808": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Nike hisseleri için yapılan analist değerlendirmesini ve fiyat hedefi korumasını içermektedir.",
+    "impact": "neutral",
+    "summary": "RBC Capital analisti, Nike için sektöre paralel performans notunu yineleyerek 40 dolarlık fiyat hedefini korudu."
+   },
+   "NKE-144697431": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Nike'ın Kasım 2026'da sona eren çeyreğe ait kazanç ve gelir gerçekleşmelerini konu almaktadır.",
+    "impact": "positive",
+    "summary": "Nike, Kasım 2026'da sona eren çeyrekte kazanç tahminlerini aşmayı başardı."
+   },
+   "PFE-144632949": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Şirketin kanser tedavisi ilacı ELREXFIO için Faz 3 çalışmalarının başarılı sonuçlanması ve etiket genişletme hedefi doğrudan Pfizer'ı ilgilendirmektedir.",
+    "impact": "positive",
+    "summary": "Pfizer, ELREXFIO tedavisi için yürüttüğü iki Faz 3 çalışmasının başarıyla sonuçlandığını ve 2027 yılında ABD'de etiket genişletmesi için başvurmayı hedeflediğini açıkladı."
+   },
+   "PFE-144623085": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Şirketin patent süresi dolmaları ve kazanç beklentileri doğrudan kendi mali durumunu ve gelecekteki performansını yansıtmaktadır.",
+    "impact": "negative",
+    "summary": "Pfizer, patent sürelerinin dolması ve azalan COVID-19 satışları nedeniyle 2027 yılı düzeltilmiş kazanç tahminlerinin piyasa beklentilerinin altında kalacağını öngördü."
+   },
+   "PFE-144507885": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber tamamen diğer iki kuantum bilişim şirketini konu almakta olup Pfizer ile herhangi bir bağı bulunmamaktadır.",
+    "impact": "neutral",
+    "summary": "D-Wave Quantum ve Rigetti Computing hisselerinin 2027 yılındaki durumları karşılaştırılmıştır."
+   },
+   "PFE-144505360": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Haber Medicus Pharma şirketini odakta tutsa da Pfizer destekli bir kanser ilacından bahsettiği için dolaylı olarak ilgilidir.",
+    "impact": "neutral",
+    "summary": "Medicus Pharma, bir yatırımcı etkinliğinde Pfizer destekli araştırma aşamasındaki kanser ilacı stratejisini açıklayacak."
+   },
+   "PFE-144504580": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Bir aracı kurumun hisse notunu ve hedef fiyatını doğrudan Pfizer için güncellemesi şirketi yakından ilgilendirmektedir.",
+    "impact": "positive",
+    "summary": "HSBC analisti Pfizer hissesini Tut seviyesinden Al seviyesine yükseltirken hedef fiyatını da artırdı."
+   },
+   "XOM-144816613": {
+    "no": 1,
+    "relevance": "indirect",
+    "reason": "Haber genel olarak benzin fiyatlarının bileşenlerini ele aldığından ExxonMobil ile dolaylı bir ilgisi vardır.",
+    "impact": "neutral",
+    "summary": "Kasım 2026'da ortalama bir galon benzin fiyatının büyük kısmının ham petrole gittiği belirtilmektedir."
+   },
+   "XOM-144784048": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Exxon'un Irak'taki olası petrol faaliyetlerini konu almaktadır.",
+    "impact": "positive",
+    "summary": "Irak, OPEC ilişkileri bozulurken Exxon ve Chevron'u petrol zenginlikleriyle çekmeye çalışmaktadır."
+   },
+   "XOM-144733056": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Haber doğrudan Exxon'un büyük bir LNG yatırımını ve hisse senedi üzerindeki hareketini ele almaktadır.",
+    "impact": "positive",
+    "summary": "Exxon'un 14,5 milyarlık devasa bir LNG tesisine yatırım yapma kararı sonrasında şirket hisseleri yükselmiştir."
+   },
+   "XOM-144601454": {
+    "no": 4,
+    "relevance": "none",
+    "reason": "Haber tamamen rakip şirket Chevron'un hisse senedi düşüşüyle ilgilidir.",
+    "impact": "neutral",
+    "summary": "Chevron hisseleri, petrol fiyatlarının düşmesiyle birlikte Cuma günü değer kaybetmiştir."
+   },
+   "XOM-144504641": {
+    "no": 5,
+    "relevance": "direct",
+    "reason": "Haber doğrudan ExxonMobil'in Roraima bloğundaki arama faaliyetlerini ve yaşanan anlaşmazlığı konu almaktadır.",
+    "impact": "neutral",
+    "summary": "Guyana ile Venezuela arasındaki anlaşmazlık nedeniyle ExxonMobil'in Roraima bloğundaki arama çalışmaları belirsizlik içindedir."
+   }
+  }
+ ]
+}
