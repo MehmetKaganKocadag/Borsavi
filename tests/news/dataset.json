@@ -1,0 +1,682 @@
+[
+  {
+    "id": "AAPL-144867202",
+    "company": "Apple Inc. (AAPL)",
+    "headline": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
+    "summary": "Apple Inc. (AAPL) stock inched higher in Thursday’s pre-market trading as Yorkville Ives analyst Daniel Ives sees further growth from the company’s AI plans and iPhone business. The 5-star analyst reaffirmed his Outperform rating and $400 price target, implying nearly 17% upside from the December 23 closing price of $342.43. Ives calls Apple the “toll collector on the consumer AI highway.” He believes its large installed base and high-margin Services business give it an advantage as AI becomes p",
+    "url": "https://finnhub.io/api/news?id=005ebc5db09239f8865dab939b7e038fd1165832ab6695d8b7eb7b2e258741d8",
+    "publishedAt": "2026-12-24T20:04:46.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "positive",
+      "note": "Analist, Apple'ın yapay zeka ve iPhone büyümesi beklentisiyle olumlu görüşünü gerekçeleriyle yineliyor."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "AAPL-144862850",
+    "company": "Apple Inc. (AAPL)",
+    "headline": "Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees ‘Little To No Impact’ On Meta, Apple",
+    "summary": "The Amsterdam District Court ruled that Meta offered its smart glasses without sufficiently effective safeguards to protect others' privacy.",
+    "url": "https://finnhub.io/api/news?id=30cb47ac44e42dae9b0adc6b8f22b7514d3a267d68b80a6d5188e7221ccb3870",
+    "publishedAt": "2026-12-24T13:27:56.000Z",
+    "draft": {
+      "relevance": "indirect",
+      "impact": "neutral",
+      "note": "Haber Meta'nın gözlük satış yasağı. Apple yalnızca \"etkisi az olur\" yorumunda geçiyor."
+    },
+    "label": {
+      "relevance": "indirect",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "AAPL-144825954",
+    "company": "Apple Inc. (AAPL)",
+    "headline": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+    "summary": "The last time the iPhone maker finished first, it dropped to last the next year -- and its stock still soared.",
+    "url": "https://finnhub.io/api/news?id=a6f9e2e98ef896fd86979d3eb38349d80b0ac41f6ffd2729b577cf235b2cd494",
+    "publishedAt": "2026-12-23T00:36:01.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "neutral",
+      "note": "Apple yılın en iyisi olabilir, ama geçmişte lider ertesi yıl sona düşmüş. Olumlu ve olumsuz bir arada."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "AAPL-144813632",
+    "company": "Apple Inc. (AAPL)",
+    "headline": "Appl Group Orders 5 MWh Battery From ADS-TEC Energy to Power Night Shifts With Solar Energy",
+    "summary": "NÜRTINGEN, Germany & WEMDING, Germany, December 22, 2026--Appl Group has ordered a 2.5 MW/5 MWh BESS5000 battery energy storage system from ADS-TEC Energy as part of its ongoing investment in energy infrastructure. The group is already planning a further expansion.",
+    "url": "https://finnhub.io/api/news?id=b135dbc04e396608b6500bec4bb8eff303853ab260607b186dbc3ad6fc90340d",
+    "publishedAt": "2026-12-22T09:56:00.000Z",
+    "draft": {
+      "relevance": "none",
+      "impact": "neutral",
+      "note": "Tuzak: Alman \"Appl Group\" şirketi, Apple değil."
+    },
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "AAPL-144788270",
+    "company": "Apple Inc. (AAPL)",
+    "headline": "Cybersecurity firm warns iPhone users to act now to avoid hacks",
+    "summary": "Kaspersky identifies exploit kits targeting vulnerable iPhones to hack online wallets.",
+    "url": "https://finnhub.io/api/news?id=62872b17c13a5198b601238f84c1c5ce3d55a32c85b3830cb269fcd144b8cb0d",
+    "publishedAt": "2026-12-21T21:37:36.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "negative",
+      "note": "iPhone'ları hedef alan saldırı araçları bulunmuş. Ürün güvenliği sorunu."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "TSLA-144888283",
+    "company": "Tesla Inc (TSLA)",
+    "headline": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
+    "summary": "The chip maker you remember from math class is quietly outrunning the biggest names in tech, while an AI giant that doubled its sales has little to show for it. So why does one look pricey and the other look cheap?",
+    "url": "https://finnhub.io/api/news?id=705fb6a2fa700f56ad7e7a9f6fade91372f64509a08744ccb2eb14d29d7dd749",
+    "publishedAt": "2026-12-26T16:27:35.000Z",
+    "draft": {
+      "relevance": "indirect",
+      "impact": "neutral",
+      "note": "Hesap makinesi üreticisi, Tesla'nın da içinde olduğu \"Magnificent Seven\" grubunu geçmiş. Tesla'ya özgü bilgi yok."
+    },
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "TSLA-144851397",
+    "company": "Tesla Inc (TSLA)",
+    "headline": "Tesla delivers first Cybercab to private individual",
+    "summary": "Tesla's self-driving and autonomy initiatives hit a new milestone today with the first delivery of a Cybercab to a private individual.",
+    "url": "https://finnhub.io/api/news?id=3dc4ae1f1f1732b8e0df28e7c9c9cdf4f2cbdd1bc0b71372f30cfa6cd57df83d",
+    "publishedAt": "2026-12-23T18:05:21.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "positive",
+      "note": "İlk Cybercab bir bireysel müşteriye teslim edilmiş. Üründe somut ilerleme."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "TSLA-144846423",
+    "company": "Tesla Inc (TSLA)",
+    "headline": "Tesla: European Momentum, But A Valuation In Overdrive (Rating Downgrade)",
+    "summary": "The bear case on Tesla, Inc.: Germany's assisted-driving approval could add roughly â¬250 million yearly, while a 45x 2029 earnings multiple looks stretched.",
+    "url": "https://finnhub.io/api/news?id=165a962ba39d0ebe5f3e55ea5d99b45c519c90103bda9902093537e1c0e7a4c5",
+    "publishedAt": "2026-12-23T08:36:27.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "negative",
+      "note": "Avrupa'da ivme var, ama haberin sonucu aşırı değerleme nedeniyle not indirimi."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "TSLA-144815238",
+    "company": "Tesla Inc (TSLA)",
+    "headline": "Elon Musk Says Larry Page ‘Does Not Seem to Care if the Humans Are Around’ and Their Birthday Party Clash Pushed Him into Co-Founding OpenAI",
+    "summary": "Elon Musk says a birthday party clash with Larry Page over AI and humanity was the final straw that led him to start OpenAI.",
+    "url": "https://finnhub.io/api/news?id=79205e2351061288d13fa9e5292d49f683a4911edfa0a1ca20ca1a8bca2a6a51",
+    "publishedAt": "2026-12-22T07:45:06.000Z",
+    "draft": {
+      "relevance": "none",
+      "impact": "neutral",
+      "note": "Musk'ın OpenAI'yi kurma hikayesi. Kişiyle ilgili, Tesla ile değil."
+    },
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "TSLA-144815371",
+    "company": "Tesla Inc (TSLA)",
+    "headline": "‘Very Good Self Driving:’ Ross Gerber Praises Tesla FSD’s Latest Update, But Says It’s Still ‘Not Fully Self Driving’",
+    "summary": "Gerber praised Tesla’s improved Full Self-Driving v15 but flagged issues as the EU approved supervised FSD.",
+    "url": "https://finnhub.io/api/news?id=b030cefdb2146a76b8bb61414d031836ad6dff2952f7aaff6db0d3ee52f67c5c",
+    "publishedAt": "2026-12-22T01:39:15.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "neutral",
+      "note": "Yatırımcı FSD güncellemesini övüyor, ama hâlâ tam otonom olmadığını söylüyor."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "NVDA-144887676",
+    "company": "Nvidia Corp (NVDA)",
+    "headline": "Caterpillar (CAT) Deepens Its AI Machinery Push",
+    "summary": "Caterpillar (NYSE:CAT) has expanded its collaboration with NVIDIA to develop AI-powered and autonomous construction equipment for global markets. The partnership focuses on integrating NVIDIA computing platforms into Caterpillar machinery, targeting use cases such as autonomous hauling and remote operations. Caterpillar plans to apply the AI equipment roadmap to opportunities in the UK construction equipment market, including infrastructure and energy projects. This expanded Caterpillar and...",
+    "url": "https://finnhub.io/api/news?id=681c64e06ecd32fe12bf2f42128cfce6322ec79a49293c239f04a51fbf7eae3b",
+    "publishedAt": "2026-12-26T14:06:41.000Z",
+    "draft": {
+      "relevance": "indirect",
+      "impact": "positive",
+      "note": "Haberin öznesi Caterpillar, ama Nvidia platformlarını kullanacak bir ortaklık genişliyor."
+    },
+    "label": {
+      "relevance": "indirect",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "NVDA-144886230",
+    "company": "Nvidia Corp (NVDA)",
+    "headline": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
+    "summary": "Analysts see the AI leader's stock trading between $90 and $300. Here's where the average lands.",
+    "url": "https://finnhub.io/api/news?id=03543297e24a50f79e7d402395700ca7d20e8501fa5d466bd8e2c31b39053f59",
+    "publishedAt": "2026-12-26T10:48:01.000Z",
+    "draft": {
+      "relevance": "none",
+      "impact": "neutral",
+      "note": "Anthropic'in hisse beklentisi. Nvidia geçmiyor."
+    },
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "NVDA-144879389",
+    "company": "Nvidia Corp (NVDA)",
+    "headline": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
+    "summary": "Key TakeawaysMegaspeed is a Singapore cloud firm that bought $4. 8 billion of Nvidia chips from June 2024 to June 2025, according to a New York Times investigation.",
+    "url": "https://finnhub.io/api/news?id=a79d638bf7e06bd120c486f83ac8d57d35759fedce9d9dda713b07ba5b01e86e",
+    "publishedAt": "2026-12-25T18:36:31.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "negative",
+      "note": "Nvidia çiplerini alan bir şirkete dava açılıyor, bir senatör Nvidia'dan vergi yanıtı istiyor."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "NVDA-144875315",
+    "company": "Nvidia Corp (NVDA)",
+    "headline": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
+    "summary": "Nvidia Corp. (NASDAQ:NVDA) has bounced from its December low after testing its rising 200-week moving average for the first time since the artificial intelligence bull market began, Futurum Equities’ Shay Boloor noted on Thursday. Revenue Doubles, Valuation Shrinks “You’re essentially paying 60% less for every dollar of Nvidia’s revenue than you were coming into 2026,” the tech analyst said. Nvidia is down about 25% so far this year despite more than doubling its third-quarter revenue to $115.84",
+    "url": "https://finnhub.io/api/news?id=1b91ce2b41ea98668c2123d32002495d24e3b27fe89248f10196c90d793258e6",
+    "publishedAt": "2026-12-25T06:18:25.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "neutral",
+      "note": "Gelir iki katına çıkmış, hisse %25 düşmüş. Olumlu ve olumsuz bir arada."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "NVDA-144873116",
+    "company": "Nvidia Corp (NVDA)",
+    "headline": "‘I’ll Sign It’: Trump Says US Will ‘Guard’ Elite Chips, as China Vows ‘Resolute Countermeasures’ Against Export Control Bill",
+    "summary": "President Donald Trump said Thursday that he will sign legislation tightening U.S. export controls on advanced chips to China, while playing down the risk of retaliation from Beijing. ‘I’ll Sign It’ Trump told reporters in Palm Beach, Florida, that he had seen the bill, which had just been delivered, and that he would read it “very carefully tonight.” “You know I’ll sign it, but a lot of the details are up to the president,” he added. He said the U.S. wants to sell chips “all over the world” but",
+    "url": "https://finnhub.io/api/news?id=ba440a0c39e02f5c0291a883566ba9111901f76b51d8f01b122594598770a6cf",
+    "publishedAt": "2026-12-25T01:49:03.000Z",
+    "draft": {
+      "relevance": "indirect",
+      "impact": "negative",
+      "note": "Çin'e ileri çip ihracatı kısıtlanıyor. Nvidia'nın adı geçmiyor, ama ana işini etkiliyor."
+    },
+    "label": {
+      "relevance": "indirect",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "JPM-144876295",
+    "company": "JPMorgan Chase & Co. (JPM)",
+    "headline": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
+    "summary": "JPMorgan Chase (NYSE:JPM) is extending its Kinexys blockchain platform to banks in Japan for cross-border transfers. The rollout lets participating Japanese banks offer 24/7 blockchain-based payment services to their corporate clients. Kinexys expansion into Japan broadens JPMorgan's blockchain infrastructure reach beyond its direct customer base. The Kinexys move into Japanese banks matters, but investors also need to weigh JPMorgan's wider business strengths and risks. Ask Charlie whether...",
+    "url": "https://finnhub.io/api/news?id=07b6f1c13fd66570e365fcb852682e19be5c38691682c7fe54e58bb9b9b9a96e",
+    "publishedAt": "2026-12-25T11:06:32.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "positive",
+      "note": "JPMorgan, blokzincir ödeme platformunu Japon bankalarına açıyor."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "JPM-144820260",
+    "company": "JPMorgan Chase & Co. (JPM)",
+    "headline": "First Tracks Biotherapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+    "summary": "SAN DIEGO, Dec. 22, 2026 (GLOBE NEWSWIRE) -- First Tracks Biotherapeutics, Inc. (Nasdaq: TRAX), a clinical-stage biotechnology company advancing antibody therapeutics that modulate immune pathways implicated in autoimmune and inflammatory diseases, today announced that Daniel Faga, president and chief executive officer, will present at the 45th Annual J.P. Morgan Healthcare Conference on Tuesday, Jan. 12, 2027 at 4:30pm PT / 7:30pm ET. A live webcast of the presentation will be available on the",
+    "url": "https://finnhub.io/api/news?id=5929c32295119c7aa8a78df1129aec147194c9ec7489b57dae4f7882645394ea",
+    "publishedAt": "2026-12-22T21:15:00.000Z",
+    "draft": {
+      "relevance": "none",
+      "impact": "neutral",
+      "note": "Tuzak: Bir biyoteknoloji şirketi, adı J.P. Morgan olan konferansta sunum yapacak."
+    },
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "JPM-144814664",
+    "company": "JPMorgan Chase & Co. (JPM)",
+    "headline": "Fed Says Capital Surcharge For Largest Banks To Stay At 2026 Levels Through 2027, Revised Rule Effective January 1, 2028",
+    "summary": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "url": "https://finnhub.io/api/news?id=4bc217d7a8cbf0a30818b1318ef293aedd2be3b220f5fb3bf14d65cc1d20832a",
+    "publishedAt": "2026-12-21T17:14:27.000Z",
+    "draft": {
+      "relevance": "indirect",
+      "impact": "neutral",
+      "note": "Büyük bankaların sermaye ek yükü 2027'de değişmiyor. JPMorgan'ı kapsıyor, ama yeni bir yük ya da rahatlama yok."
+    },
+    "label": {
+      "relevance": "indirect",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "JPM-144768259",
+    "company": "JPMorgan Chase & Co. (JPM)",
+    "headline": "Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang",
+    "summary": "Key TakeawaysThe Justice Department’s Dec. 16 debanking report named JPMorgan, Bank of America, Wells Fargo, Capital One and TD.",
+    "url": "https://finnhub.io/api/news?id=ffaff41663eed0ff0e006d7ad4ee0397e29098faeb711ed7a6bf1f002c746852",
+    "publishedAt": "2026-12-20T10:49:42.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "negative",
+      "note": "Adalet Bakanlığı, müşterilerin hesaplarının kapatılmasıyla ilgili raporda JPMorgan'ın adını veriyor."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "JPM-144622882",
+    "company": "JPMorgan Chase & Co. (JPM)",
+    "headline": "NET Stock Could Rally Nearly 40% As JPMorgan Raises Target — Citi Sees $8.6B AI Deal Boosting Profit Margins",
+    "summary": "Cloudflare's management expects the AI customer to quickly \"blow through\" its $750 million software commitment, Citi said after discussions with the company's CEO and CFO.",
+    "url": "https://finnhub.io/api/news?id=8a6d16bb2903aad0e410b9bbfe9c85f15bf8375569cc3247a3baa7f7e7256793",
+    "publishedAt": "2026-12-15T14:13:52.000Z",
+    "draft": {
+      "relevance": "none",
+      "impact": "neutral",
+      "note": "Tuzak: Haber Cloudflare hakkında. JPMorgan yalnızca hedef fiyat veren kurum."
+    },
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "PFE-144632949",
+    "company": "Pfizer Inc. (PFE)",
+    "headline": "Pfizer Targets 2027 ELREXFIO Label Expansion After Two Phase 3 Trial Wins",
+    "summary": "Pfizer (NYSE:PFE) plans to submit results from two late-stage trials of its multiple myeloma treatment ELREXFIO to global regulators, targeting a potential U.S. label expansion in 2027 for use after earlier relapses. The company said the Phase 3 MagnetisMM-5 and MagnetisMM-32 trials met their prima",
+    "url": "https://finnhub.io/api/news?id=7c5dfd398dbba3b6f5b3a8431963656a3e85b3d2d378a231ff5401d24777539f",
+    "publishedAt": "2026-12-16T00:12:06.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "positive",
+      "note": "İki geç aşama deneme başarılı olmuş, ilacın kullanım alanı genişleyebilir."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "PFE-144623085",
+    "company": "Pfizer Inc. (PFE)",
+    "headline": "Pfizer Forecasts 2027 Earnings Below Expectations as Patent Expirations Expected to Cost $5 Billion",
+    "summary": "Pfizer (NYSE:PFE) issued its financial outlook for 2027 on Tuesday, forecasting adjusted earnings below Wall Street expectations as the pharmaceutical company anticipates a $5 billion impact from upcoming patent expirations affecting several of its major products. The company said its annual outlook also incorporates pressures associated with declining COVID-19 product sales, global pricing dynamics and foreign exchange movements.",
+    "url": "https://finnhub.io/api/news?id=8bd689de9d6f1d05442dd96326d61f3a3e4d5748f24496e58d5e0d0b70aab625",
+    "publishedAt": "2026-12-15T14:01:05.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "negative",
+      "note": "2027 kâr tahmini beklentinin altında, patent kayıplarının etkisi 5 milyar dolar."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "PFE-144507885",
+    "company": "Pfizer Inc. (PFE)",
+    "headline": "D-Wave Quantum vs. Rigetti Computing: Which Quantum Computing Stock Is a Better Buy for 2027?",
+    "summary": "D-Wave's revenue grew about 179% last year, while Rigetti's fell 34%, yet both are burning cash heading into 2027.",
+    "url": "https://finnhub.io/api/news?id=993a11e5446aca0e62d3159c6a5561e06008172708d3edfad60a7c20e9670dac",
+    "publishedAt": "2026-12-10T18:23:07.000Z",
+    "draft": {
+      "relevance": "none",
+      "impact": "neutral",
+      "note": "İki kuantum bilgisayar şirketinin karşılaştırması."
+    },
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "PFE-144505360",
+    "company": "Pfizer Inc. (PFE)",
+    "headline": "Medicus Pharma to outline Pfizer-backed cancer drug strategy at investor showcase",
+    "summary": "Medicus Pharma (NASDAQ:MDCX) will outline its precision oncology strategy and development plans for an investigational cancer drug at an investor showcase next week, as the clinical-stage biotech looks to advance its pipeline and position itself for potential partnerships. CEO Dr Raza Bokhari...",
+    "url": "https://finnhub.io/api/news?id=1b6d8ccf8a0e656679878fb0bad72d1ea46fd0024dbb0b3994af062d4de63804",
+    "publishedAt": "2026-12-10T15:34:00.000Z",
+    "draft": {
+      "relevance": "indirect",
+      "impact": "neutral",
+      "note": "Haberin öznesi Medicus. Pfizer yalnızca ilacın destekçisi olarak geçiyor."
+    },
+    "label": {
+      "relevance": "indirect",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "PFE-144504580",
+    "company": "Pfizer Inc. (PFE)",
+    "headline": "HSBC Upgrades Pfizer to Buy, Raises Price Target to $35",
+    "summary": "HSBC  analyst Rajesh Kumar   upgrades Pfizer (NYSE:PFE) from Hold to Buy and raises the price target from $30 to $35.",
+    "url": "https://finnhub.io/api/news?id=64b9d62d129c719e0fc4e460091abb9eac2ae1c72d321c366418fa581fc4e76c",
+    "publishedAt": "2026-12-10T08:47:13.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "positive",
+      "note": "HSBC notunu \"tut\"tan \"al\"a, hedef fiyatını 30 dolardan 35 dolara çıkarmış."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "BA-144888307",
+    "company": "Boeing Co (BA)",
+    "headline": "UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?",
+    "summary": "Key TakeawaysUPS stock is up 14% in 2026, while rival FedEx has gained 6. 3%.",
+    "url": "https://finnhub.io/api/news?id=0672583c5c1f1c90f9974396a65f3a3a17b19cf73534e3e532aa63eab50a131e",
+    "publishedAt": "2026-12-26T16:50:33.000Z",
+    "draft": {
+      "relevance": "indirect",
+      "impact": "positive",
+      "note": "Haber UPS'in nakit durumu hakkında, ama 20 adet Boeing 777 siparişi var."
+    },
+    "label": {
+      "relevance": "indirect",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "BA-144787276",
+    "company": "Boeing Co (BA)",
+    "headline": "Boeing says GE engine fix is critical for 777X approval as testing hits 75%",
+    "summary": "Investing.com -- Boeing Co (NYSE:BA) said Monday that resolving a durability issue with GE Aerospace’s (NYSE:GE) GE9X engine will be critical to securing regulatory approval and initiating deliveries for the long-delayed 777X jetliner. Shares of Boeing rose 2.5% amid the update, while GE Aerospace gained 2.2%.",
+    "url": "https://finnhub.io/api/news?id=96a6f85a58d830db3baa19812f3dac5592ef82a29f26d9c9f6c9001e65514dbb",
+    "publishedAt": "2026-12-21T18:52:45.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "neutral",
+      "note": "Kararsız kalınabilir: Motor sorunu 777X onayını tehdit ediyor, ama testlerin %75'i bitmiş."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "BA-144642623",
+    "company": "Boeing Co (BA)",
+    "headline": "BAE Systems selected as prime contractor for NAWCAD WOLF Integrated Command, Control and Intel Systems Kitting",
+    "summary": "BAE Systems (LON: BA) has been selected as the prime contractor for the Integrated Command, Control and Intel Systems (IC2&IS) Kitting program, supporting the Naval Air Warfare Center Aircraft Division (NAWCAD) Webster Outlying Field (WOLF).",
+    "url": "https://finnhub.io/api/news?id=8451cc20c591a126a5487a8563b6b215759f8a0582d9c9fa87293faf06490af8",
+    "publishedAt": "2026-12-16T15:00:00.000Z",
+    "draft": {
+      "relevance": "none",
+      "impact": "neutral",
+      "note": "Tuzak: Londra'da BA koduyla işlem gören BAE Systems, Boeing değil."
+    },
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "BA-144641030",
+    "company": "Boeing Co (BA)",
+    "headline": "‘Life-Threatening Situation’: NASA’s Jared Isaacman Admits ‘Poor Judgment’ Behind Boeing Starliner Mishap as Capsule Eyes 2027 Return",
+    "summary": "NASA plans an uncrewed Boeing Starliner-1 launch in January 2027 to deliver cargo to the ISS and test redesigns.",
+    "url": "https://finnhub.io/api/news?id=2f612d2fb174d385bdf909c2c560eda856a98c83ef215f744ba9dc85ede1339f",
+    "publishedAt": "2026-12-16T06:00:17.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "negative",
+      "note": "NASA, Boeing Starliner'daki tehlikeli olayda hata yapıldığını kabul ediyor."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "BA-144607897",
+    "company": "Boeing Co (BA)",
+    "headline": "Vietnam Cuts Most Tariffs in New Trade Deal With US",
+    "summary": "President Donald Trump said the US reached a trade deal with Vietnam that eliminates almost all tariffs on US goods. Vietnam will also buy 20 Boeing jets and spend billions on US agriculture. Trump announced the deal with Vietnamese President To Lam at the G20 in Florida.",
+    "url": "https://finnhub.io/api/news?id=311323591b23c0bd6770772f1a52a4f4b02711b73c9c2d69a51ee9af01e82661",
+    "publishedAt": "2026-12-14T21:52:14.000Z",
+    "draft": {
+      "relevance": "indirect",
+      "impact": "positive",
+      "note": "Haber ABD ile Vietnam arasındaki ticaret anlaşması, içinde 20 Boeing uçağı alımı var."
+    },
+    "label": {
+      "relevance": "indirect",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "NKE-144865350",
+    "company": "Nike, Inc (NKE)",
+    "headline": "Drew Rosenhaus: NFL has the most grueling schedule and it doesn't have fully-guaranteed contracts",
+    "summary": "Drew Rosenhaus, NFL agent and Rosenhaus Sports CEO, joins 'Squawk on the Street' to discuss the NFL's holiday slate, the playing schedule, contracts, and more.",
+    "url": "https://finnhub.io/api/news?id=559a2a3d5a71bbed5acbfb0c069d0bb929b15391ca5be97b23fb58b387fb1f0a",
+    "publishedAt": "2026-12-24T11:15:03.000Z",
+    "draft": {
+      "relevance": "none",
+      "impact": "neutral",
+      "note": "Bir NFL menajeriyle söyleşi. Nike geçmiyor."
+    },
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "NKE-144770107",
+    "company": "Nike, Inc (NKE)",
+    "headline": "Running shoes are booming. Wall Street isn't sold",
+    "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+    "url": "https://finnhub.io/api/news?id=0fd3b57f29a25c4fa8b61f17b3f524600e06112549c0d6bc851750ba478171ab",
+    "publishedAt": "2026-12-20T08:00:01.000Z",
+    "draft": {
+      "relevance": "indirect",
+      "impact": "neutral",
+      "note": "Koşu ayakkabısı pazarı büyüyor, ama sektör hisseleri geride. Nike'ın adı geçmiyor."
+    },
+    "label": {
+      "relevance": "indirect",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "NKE-144732106",
+    "company": "Nike, Inc (NKE)",
+    "headline": "Nike Falls 4% on China-Led Sales Miss: CEO Sees “Significant Work Ahead”",
+    "summary": "Key TakeawaysNike stock fell 4% after its fiscal second-quarter revenue dropped 11% to $11. 0 billion, and Greater China fell 29%.",
+    "url": "https://finnhub.io/api/news?id=f9f2d96934ef1f688bed86948a53220f4fac75ad7da7fdb19dd94c75994f954b",
+    "publishedAt": "2026-12-18T16:22:52.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "negative",
+      "note": "Gelir %11, Çin satışları %29 düşmüş."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "NKE-144745808",
+    "company": "Nike, Inc (NKE)",
+    "headline": "RBC Capital Reiterates Sector Perform on Nike, Maintains $40 Price Target",
+    "summary": "RBC Capital  analyst Piral Dadhania   reiterates Nike (NYSE:NKE) with a Sector Perform and maintains $40 price target.",
+    "url": "https://finnhub.io/api/news?id=34b4185e577307793589dbc1db3dcd98627ce8d9d8b9786712feddf400363e21",
+    "publishedAt": "2026-12-18T10:08:11.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "neutral",
+      "note": "RBC notunu ve hedef fiyatını değiştirmemiş, yeni bir gerekçe yok."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "NKE-144697431",
+    "company": "Nike, Inc (NKE)",
+    "headline": "Nike (NKE) Beats Q2 Earnings Estimates",
+    "summary": "Nike (NKE) delivered earnings and revenue surprises of +2.78% and -0.52%, respectively, for the quarter ended November 2026. Do the numbers hold clues to what lies ahead for the stock?",
+    "url": "https://finnhub.io/api/news?id=9cc81a059b85b468eebf9b07e870fadd2a151855573d50faad091734485444ec",
+    "publishedAt": "2026-12-17T21:25:02.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "neutral",
+      "note": "Tuzak: Başlık \"beklentiyi aştı\" diyor, ama kâr %2,78 üstünde, gelir %0,52 altında."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "XOM-144816613",
+    "company": "Exxonmobil Holdings Corp (XOM)",
+    "headline": "Where Does Your Gas Money Go?",
+    "summary": "Most of your gas money buys crude oil. A gallon of regular gas averaged $3.82 in November 2026, and about $2.13 of that was crude. The rest paid for the refinery, the pipeline, the gas station and taxes.",
+    "url": "https://finnhub.io/api/news?id=745494a88a0f77223a13ff6888854bab4aa2100412f6890c3786cdf66a5e0049",
+    "publishedAt": "2026-12-22T15:20:16.000Z",
+    "draft": {
+      "relevance": "none",
+      "impact": "neutral",
+      "note": "Benzin fiyatının neye gittiğini anlatan genel bir yazı."
+    },
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "XOM-144784048",
+    "company": "Exxonmobil Holdings Corp (XOM)",
+    "headline": "Reported Earlier, 'Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour' - Bloomberg",
+    "summary": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour ",
+    "url": "https://finnhub.io/api/news?id=b5676f8e7f81b7944f11f6295334a9cedd8e6bb465a13793460847516cca90ef",
+    "publishedAt": "2026-12-21T02:53:02.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "positive",
+      "note": "Irak, Exxon ve Chevron'u petrol sahalarına çekmeye çalışıyor. Yeni iş fırsatı."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "XOM-144733056",
+    "company": "Exxonmobil Holdings Corp (XOM)",
+    "headline": "Exxon Stock Rises on a $14.5 Billion LNG Bet",
+    "summary": "Exxon just committed to a gas plant that will not ship a single cargo for five years. The money is real, the financing is not final, and the stock's next move may depend on something else entirely.",
+    "url": "https://finnhub.io/api/news?id=064b3219f4aab67871a6f6210ef0ef5c02a8a3bd95efd45fdf14c53b870b7574",
+    "publishedAt": "2026-12-18T18:02:10.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "positive",
+      "note": "Exxon 14,5 milyar dolarlık LNG yatırımına karar vermiş. Kararsız kalınabilir: İlk sevkiyat beş yıl sonra."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "XOM-144601454",
+    "company": "Exxonmobil Holdings Corp (XOM)",
+    "headline": "What Just Happened To Chevron Stock On Friday?",
+    "summary": "Chevron stock fell 5.5% on Friday, December 11. The S&P 500 rose 0.3% the same day. Oil prices dropped that day and took the big oil companies down with them. All five other companies in Chevron's sub-industry, integrated oil and gas, with a market value of $2 billion or more, fell too. The question for holders is how closely Chevron's business is tied to crude.",
+    "url": "https://finnhub.io/api/news?id=bcd75cbfd2e177f3d633ced2b383d90d495edf827a1a9c1824b433fcb1d2640d",
+    "publishedAt": "2026-12-14T12:13:59.000Z",
+    "draft": {
+      "relevance": "indirect",
+      "impact": "negative",
+      "note": "Haber Chevron hakkında, ama petrol fiyatındaki düşüş sektördeki tüm büyük şirketleri aşağı çekmiş."
+    },
+    "label": {
+      "relevance": "indirect",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "XOM-144504641",
+    "company": "Exxonmobil Holdings Corp (XOM)",
+    "headline": "ExxonMobil's Roraima Block Faces Uncertainty Amid Guyana-Venezuela Dispute",
+    "summary": "Guyana says exploration at the Roraima block could resume next year if force majeure is lifted, pending an international court&#39;s resolution.",
+    "url": "https://finnhub.io/api/news?id=0d48ad5936997da31bd03fe63182ba154aebe7ac31d95c67276dd1d679a75bd5",
+    "publishedAt": "2026-12-10T10:34:19.000Z",
+    "draft": {
+      "relevance": "direct",
+      "impact": "negative",
+      "note": "Exxon'un Roraima sahası, Guyana ve Venezuela anlaşmazlığı yüzünden belirsiz."
+    },
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  }
+]

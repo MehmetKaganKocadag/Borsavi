@@ -1,0 +1,433 @@
+{
+ "version": "v2",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-28",
+ "runs": [
+  {
+   "GM-144692344": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Çinli otomobil üreticilerinin Amerika pazarından uzun süre uzak tutulması şirketi yerli rekabetten koruyacaktır.",
+    "impact": "positive",
+    "summary": "Senato, Çinli otomobil üreticilerinin pazar dışı bırakılmasını öngören tasarıyı oy birliğiyle kabul etti."
+   },
+   "GM-144783516": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haber tamamen Tesla hisselerinin değerlemesine ve gelecekteki projelerine odaklanmaktadır.",
+    "impact": "neutral",
+    "summary": "Tesla hisselerindeki son artış, yatırımcıların gelecekteki otonom sürüş ve batarya projelerine odaklandığını göstermektedir."
+   },
+   "GM-144642405": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Çinli elektrikli araçların pazara girişinin engellenmesi yerli üreticilerin rekabet baskısını azaltacaktır.",
+    "impact": "positive",
+    "summary": "Temsilciler Meclisi, Çinli otomobil üreticilerini en az 2042'ye kadar ABD pazarından uzak tutacak bir tasarıyı onayladı."
+   },
+   "GM-144877115": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Honda ile ortaklığın sonlandırılması planı şirketin elektrikli araç stratejilerini ve iş planını doğrudan etkilemektedir.",
+    "impact": "negative",
+    "summary": "Honda ve General Motors, elektrikli araç planları konusundaki anlaşmazlıklar nedeniyle 25 yıllık ortaklıklarını bitirmeyi planlıyor."
+   },
+   "DIS-144783352": {
+    "no": 1,
+    "relevance": "indirect",
+    "reason": "Yasal düzenlemenin yayın maliyetlerini artırma ihtimali şirketin kârlılığını olumsuz etkileyebilir.",
+    "impact": "negative",
+    "summary": "Üniversite sporları kanun tasarısı Donald Trump'ın masasına giderken, düzenleme ulusal kurallar sayesinde Nike'a yarayabilir ancak Disney, Fox ve Comcast gibi yayıncıların televizyon maliyetlerini artırabilir."
+   },
+   "DIS-144850456": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Morgan Stanley'nin güvenli liman olarak nitelendirmesi ve filmin rekor gişe hasılatı elde etmesi şirketin piyasadaki algısını güçlendirmektedir.",
+    "impact": "positive",
+    "summary": "Morgan Stanley Disney hissesini yapay zekaya karşı güvenli olarak nitelendirirken, Avengers: Doomsday filmi altı günde 1 milyar dolar hasılat elde etti."
+   },
+   "DIS-144820341": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Analistlerin şirketi yapay zeka risklerine karşı güvenli bulması ve 2027 yılı için güçlü bir dönem beklemesi yatırımcılar açısından olumludur.",
+    "impact": "positive",
+    "summary": "Morgan Stanley analistleri Disney'i yapay zekadan etkilenmeyecek güvenli bir hisse olarak sınıflandırırken, medya devinin 2027'nin ilk yarısında güçlü bir performans sergilemesini bekliyor."
+   },
+   "DIS-144746741": {
+    "no": 4,
+    "relevance": "none",
+    "reason": "Haber genel olarak sinema sektörü ve tüketici harcamalarını ele almakta olup, şirket doğrudan hedef alınmamaktadır.",
+    "impact": "neutral",
+    "summary": "Eğlence sektörüne yönelik tüketici harcamalarının güçlü kaldığı ve sinema salonları için dördüncü çeyreğin çok önemli olduğu belirtiliyor."
+   },
+   "WMT-144747406": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haberin Walmart ile herhangi bir iş bağı veya ilişkisi bulunmamaktadır.",
+    "impact": "neutral",
+    "summary": "Jerry Jones, Sanger bölgesinde 280 dönümlük bir arazi üzerinde karma kullanım projesi planlamaktadır."
+   },
+   "WMT-144897442": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haberin odak noktası Nvidia hisselerinin değerlemesidir, Walmart yalnızca kıyaslama amacıyla anılmaktadır.",
+    "impact": "neutral",
+    "summary": "Nvidia hisselerinin değerlemesi Walmart ve diğer dev şirketlerle karşılaştırılmaktadır."
+   },
+   "WMT-144786063": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber Symbotic şirketinin yöneticilerinin hisse işlemlerini ve finansal durumunu ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Symbotic hisselerindeki düşüşe rağmen bir direktör milyonlarca dolarlık hisse alımı gerçekleştirmiştir."
+   },
+   "WMT-144696232": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Haber Toys R Us markasının yeniden yükselişini ve sektördeki Walmart gibi büyük perakende rakipleriyle olan rekabetini ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Kapanan Toys R Us markası, yeni ortaklıklar ve küçültülmüş mağaza konseptleriyle yeniden pazara dönmektedir."
+   },
+   "UNH-144748119": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Şirketin aylik bin dolar temettü getirmesi için gereken hisse sayisi hesaplanmaktadir.",
+    "impact": "neutral",
+    "summary": "Mevcut fiyatlarla aylik bin dolar temettü geliri elde etmek için 1.294 adet UnitedHealth Group hissesi gerekmektedir."
+   },
+   "UNH-144770297": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haber genel olarak Nasdaq-100 endeksindeki yapay zeka satislarini ele almaktadir.",
+    "impact": "neutral",
+    "summary": "Yapay zeka satislarinin ardindan Nasdaq-100 endeksi ayi piyasasinin eşigine gelmiştir."
+   },
+   "UNH-144833047": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber SCHD fonunun performansini ve icindeki bazi hisselerin getirisini ele almaktadir.",
+    "impact": "neutral",
+    "summary": "SCHD fonundaki 43 hisse senedi yıl başından bu yana SPY'dan daha iyi performans gostermiştir."
+   },
+   "UNH-144645068": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Şirketin 2027 yili kazanc beklentisini Wall Street'in uzerinde aciklamasi olumludur ancak gelir açığı ve Medicare soruşturması risk oluşturmaktadır.",
+    "impact": "neutral",
+    "summary": "UnitedHealth, 2027 yılı kazançlarının 23.50 doların üzerinde olacağını öngörürken gelir açığı ve devam eden Medicare soruşturmasıyla karşı karşıyadır."
+   },
+   "MSFT-144847958": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haberin şirketle doğrudan veya dolaylı bir iş bağı bulunmamaktadır.",
+    "impact": "neutral",
+    "summary": "Teamily AI, insanların ve yapay zeka ajanlarının birlikte çalışmasını sağlayan Agentic Mail adlı yeni bir e-posta sistemi tanıttı."
+   },
+   "MSFT-144863499": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haber şirketle ilgili herhangi bir bilgi veya iş ilişkisi içermemektedir.",
+    "impact": "neutral",
+    "summary": "Frontier Model Forum, önümüzdeki yılın başlarında yayınlanması muhtemel bir yapay zeka olay raporlama çerçevesi geliştiriyor."
+   },
+   "MSFT-144886764": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Büyük teknoloji şirketlerinin hisse geri alımlarındaki düşüş şirketin nakit akışını ve sermaye kullanımını doğrudan ilgilendirmektedir.",
+    "impact": "neutral",
+    "summary": "Büyük teknoloji şirketlerinin bu yıl hisse geri alımlarının önemli ölçüde azaldığı ve nakdin donanım ile altyapı yatırımlarına yönlendirildiği belirtiliyor."
+   },
+   "MSFT-144877354": {
+    "no": 4,
+    "relevance": "none",
+    "reason": "Haberin odak noktası başka bir şirketin hisse hareketidir.",
+    "impact": "neutral",
+    "summary": "IREN hisseleri, genel teknoloji hisselerindeki yükselişle birlikte artış kaydetti."
+   }
+  },
+  {
+   "MSFT-144847958": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haber tamamen farklı bir girişim şirketinin yapay zeka tabanlı e-posta çözümü hakkındadır.",
+    "impact": "neutral",
+    "summary": "Teamily AI, insanların ve yapay zeka ajanlarının birlikte çalışmasını sağlayan yeni bir e-posta sistemi olan Agentic Mail'i tanıttı."
+   },
+   "MSFT-144863499": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Frontier Model Forum yapay zeka güvenliği üzerine çalıştığı için Microsoft'u dolaylı olarak ilgilendirmektedir.",
+    "impact": "neutral",
+    "summary": "Frontier Model Forum, yapay zeka olay raporlama çerçevesi geliştirmektedir ve bu çerçevenin gelecek yılın başlarında hayata geçmesi beklenmektedir."
+   },
+   "MSFT-144886764": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Şirketin bu yıl hisse geri alımlarının düştüğü ve nakdin farklı alanlara yönlendirildiği doğrudan belirtilmektedir.",
+    "impact": "neutral",
+    "summary": "Microsoft ve diğer büyük teknoloji şirketlerinin bu yılın ilk dokuz ayındaki hisse geri alımları geçen yıla kıyasla önemli ölçüde düşüş gösterdi."
+   },
+   "MSFT-144877354": {
+    "no": 4,
+    "relevance": "none",
+    "reason": "Haber tamamen IREN şirketinin hisse senedi hareketleri ve yapay zeka altyapısıyla ilgilidir.",
+    "impact": "neutral",
+    "summary": "IREN hisseleri teknoloji hisselerindeki genel yükselişle birlikte artış kaydetti."
+   },
+   "WMT-144747406": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haberin şirketle herhangi bir ticari veya kurumsal bağı bulunmamaktadır.",
+    "impact": "neutral",
+    "summary": "Jerry Jones, Sanger bölgesinde 280 dönümlük bir arazi üzerinde karma kullanımlı bir proje planlamaktadır."
+   },
+   "WMT-144897442": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Şirket yalnızca değerleme karşılaştırması amacıyla bir kıstas olarak geçmektedir.",
+    "impact": "neutral",
+    "summary": "Nvidia hissesinin değerlemesi Walmart ve diğer bazı dev şirketlerle kıyaslanmaktadır."
+   },
+   "WMT-144786063": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber tamamen farklı bir şirketin yöneticisinin hisse alımı ve finansal durumu hakkındadır.",
+    "impact": "neutral",
+    "summary": "Symbotic şirketinin hisseleri düşüş yaşarken, bir direktör milyonlarca dolar değerinde hisse satın almıştır."
+   },
+   "WMT-144696232": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Şirket, Toys “R” Us markasının geçmişindeki ve bugünkü rekabet ortamındaki büyük bir oyuncu olarak anılmaktadır.",
+    "impact": "neutral",
+    "summary": "Iflas eden Toys “R” Us markası, yeni perakende stratejileri ve ortaklıklarla mağazalarını yeniden açarak pazara geri dönmektedir."
+   },
+   "UNH-144748119": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Şirketin temettü ödemeleri ve hisse maliyetleri yatırımcılar için hesaplanmıştır.",
+    "impact": "neutral",
+    "summary": "Mevcut fiyatlarla aylık 1.000 dolar temettü elde etmek için UnitedHealth Group'tan 1.294 hisse gerekmektedir."
+   },
+   "UNH-144770297": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haber genel olarak yapay zeka satış baskısını ve Nasdaq-100 endeksindeki hareketleri ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Yapay zeka odaklı satışlar Nasdaq-100 endeksini ayı piyasasının eşiğine getirmiştir."
+   },
+   "UNH-144833047": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber SCHD fonundaki hisselerin genel performansını ele almaktadır.",
+    "impact": "neutral",
+    "summary": "SCHD fonundaki bazı şirketler yıl başından bu yana SPY endeksinin üzerinde getiri sağlamıştır."
+   },
+   "UNH-144645068": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Şirketin 2027 kazanç tahminleri ve devam eden sektörel sorunları doğrudan açıklanmıştır.",
+    "impact": "neutral",
+    "summary": "UnitedHealth, 2027 yılı kazanç tahminini Wall Street beklentilerinin üzerinde açıklarken gelir açığı ve devam eden Medicare soruşturmasıyla karşı karşıyadır."
+   },
+   "DIS-144783352": {
+    "no": 1,
+    "relevance": "indirect",
+    "reason": "Üniversite sporları yasasının yayın hakları maliyetlerini artırma ihtimali şirketin kârlılığını olumsuz etkileyebilir.",
+    "impact": "negative",
+    "summary": "Yeni üniversite sporları kanunu, ulusal kurallar sayesinde Nike'a avantaj sağlarken Disney, Fox ve Comcast gibi yayıncıların televizyon maliyetlerini artırabilir."
+   },
+   "DIS-144850456": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Morgan Stanley'nin yapay zekaya karşı güvenli hisse olarak nitelendirmesi ve filmin hızlı gişe başarısı şirketin güçlü konumunu desteklemektedir.",
+    "impact": "positive",
+    "summary": "Morgan Stanley Disney hisselerini yapay zekaya karşı güvenli olarak etiketlerken, Avengers: Doomsday altı günde bir milyar dolar hasılat elde etti."
+   },
+   "DIS-144820341": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Analistlerin şirketi güvenli liman olarak görmesi ve 2027'nin ilk yarısı için güçlü beklenti açıklaması yatırımcı algısını olumlu etkiler.",
+    "impact": "positive",
+    "summary": "Morgan Stanley analistleri Disney'i yapay zekaya karşı güvenli hisse olarak tanımladı ve medya devi için 2027'nin ilk yarısının güçlü geçmesini bekliyor."
+   },
+   "DIS-144746741": {
+    "no": 4,
+    "relevance": "none",
+    "reason": "Haber genel olarak sinema sektöründeki tüketici harcamalarını ele almakta olup şirketle doğrudan bir iş bağı kurmamaktadır.",
+    "impact": "neutral",
+    "summary": "G Squared Private Wealth'ten Victoria Greene, eğlence sektöründeki tüketici harcamalarının sinema salonları için dördüncü çeyrekte çok güçlü seyrettiğini belirtti."
+   },
+   "GM-144692344": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Çinli elektrikli araç üreticilerine karşı pazar koruması sağlayacak yasa tasarısının şirkete rekabet avantajı getirme ihtimali bulunmaktadır.",
+    "impact": "positive",
+    "summary": "Senato, Çinli otomobil üreticilerinin ABD pazarından uzun süre uzak tutulması yönünde oy kullandı."
+   },
+   "GM-144783516": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haber tamamen Tesla hisselerinin değerlemesine ve gelecekteki projelerine odaklanmaktadır.",
+    "impact": "neutral",
+    "summary": "Tesla hisselerini mevcut fiyattan satın almanın mantıklı olup olmadığı gelecekteki projelere ve beklentilere bağlanmaktadır."
+   },
+   "GM-144642405": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Çinli ucuz araçların pazara girişini engelleyecek yasa tasarısının onaylanması yerli üreticilerin rekabet baskısını azaltacaktır.",
+    "impact": "positive",
+    "summary": "Temsilciler Meclisi, Çinli otomobil üreticilerinin ABD pazarına girişini 2042 yılına kadar engelleyebilecek bir tasarıyı onayladı."
+   },
+   "GM-144877115": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Honda ile ortaklığın sonlandırılması şirketin elektrikli araç ve batarya stratejilerinde yeni bir dönemi beraberinde getirmektedir.",
+    "impact": "neutral",
+    "summary": "Honda ve General Motors, elektrikli araç planlarındaki anlaşmazlıklar nedeniyle 25 yıllık ortaklıklarını sonlandırmayı planlıyor."
+   }
+  },
+  {
+   "MSFT-144847958": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haber tamamen başka bir girişimin yeni ürününü ele almaktadır ve şirketin faaliyetleriyle doğrudan veya dolaylı bir bağı bulunmamaktadır.",
+    "impact": "neutral",
+    "summary": "Teamily AI, insanlar ve yapay zeka ajanlarının birlikte çalışabilmesi için tasarlanan Agentic Mail adlı yeni e-posta sistemini tanıttı."
+   },
+   "MSFT-144863499": {
+    "no": 2,
+    "relevance": "indirect",
+    "reason": "Haber, yapay zeka güvenliği düzenlemeleri üzerinde çalışan sektörel bir forumu ele almakta olup şirketin yapay zeka alanındaki operasyonlarını etkileyebilir.",
+    "impact": "neutral",
+    "summary": "Frontier Model Forum, önümüzdeki yılın başlarında hayata geçirilmesi planlanan bir yapay zeka olay raporlama çerçevesi geliştiriyor."
+   },
+   "MSFT-144886764": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Şirketin ve diğer büyük teknoloji devlerinin hisse geri alım miktarındaki büyük düşüş doğrudan finansal nakit akışı stratejilerini ilgilendirmektedir.",
+    "impact": "neutral",
+    "summary": "Büyük teknoloji şirketlerinin bu yıl hisse geri alımlarının önemli ölçüde azaldığı ve nakdin farklı alanlara yönlendirildiği belirtiliyor."
+   },
+   "MSFT-144877354": {
+    "no": 4,
+    "relevance": "none",
+    "reason": "Haber başka bir şirketin hisse senedi hareketini konu almakta olup şirketle ilgili bir iş bağı içermemektedir.",
+    "impact": "neutral",
+    "summary": "Teknoloji hisselerindeki genel yükselişin etkisiyle IREN hisselerinde artış yaşandı."
+   },
+   "DIS-144783352": {
+    "no": 1,
+    "relevance": "indirect",
+    "reason": "Yeni spor kanunu tasarısı şirketin yayın maliyetlerini artırma riski taşıyor.",
+    "impact": "negative",
+    "summary": "Kolej sporları tasarısının yasalaşması durumunda Disney, Fox ve Comcast gibi yayıncıların yüksek televizyon maliyetleriyle karşı karşıya kalabileceği belirtiliyor."
+   },
+   "DIS-144850456": {
+    "no": 2,
+    "relevance": "direct",
+    "reason": "Morgan Stanley tarafından yapay zekaya karşı güvenli bulunması ve filminin gişede hızlı gelir elde etmesi şirket adına olumlu bir değerlendirmedir.",
+    "impact": "positive",
+    "summary": "Morgan Stanley şirketin hissesini yapay zekaya karşı güvenli olarak nitelendirirken, Avengers: Doomsday filmi kısa sürede yüksek gişe hasılatına ulaştı."
+   },
+   "DIS-144820341": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Analistlerin şirketi yapay zeka risklerine karşı güvenli görmesi ve 2027'nin ilk yarısı için güçlü beklentiler paylaşması şirket algısını destekliyor.",
+    "impact": "positive",
+    "summary": "Morgan Stanley analistleri Disney'i yapay zekadan etkilenmeyecek güvenli bir hisse olarak sınıflandırarak 2027'nin ilk yarısının güçlü geçmesini bekliyor."
+   },
+   "DIS-144746741": {
+    "no": 4,
+    "relevance": "none",
+    "reason": "Haber genel tüketici harcamaları ve sinema sektörü üzerine olup şirketle doğrudan bir bağı bulunmamaktadır.",
+    "impact": "neutral",
+    "summary": "Eğlence sektöründeki tüketici harcamalarının güçlü kaldığı ve sinema salonları için dördüncü çeyreğin çok önemli olduğu ifade ediliyor."
+   },
+   "WMT-144747406": {
+    "no": 1,
+    "relevance": "none",
+    "reason": "Haber Jerry Jones'ün gayrimenkul projesini konu almakta olup Walmart ile hiçbir iş bağı bulunmamaktadır.",
+    "impact": "neutral",
+    "summary": "Jerry Jones, Sanger bölgesindeki 280 dönümlük arazide karma kullanım projesi planlamaktadır."
+   },
+   "WMT-144897442": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Şirket yalnızca değerleme karşılaştırması amacıyla geçmektedir ve haberin asıl konusu yapay zeka yatırımlarıdır.",
+    "impact": "neutral",
+    "summary": "Yapay zeka yatırımlarının öne çıktığı bir günde Nvidia hisselerinin Walmart ve diğer büyük şirketlere kıyasla daha ucuz olduğu belirtilmektedir."
+   },
+   "WMT-144786063": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber tamamen Symbotic şirketinin hisse hareketleri ve iç içerikli alımlarla ilgilidir.",
+    "impact": "neutral",
+    "summary": "Symbotic hisselerindeki düşüşe rağmen bir direktör milyonlarca dolarlık hisse alımı gerçekleştirmiştir."
+   },
+   "WMT-144696232": {
+    "no": 4,
+    "relevance": "indirect",
+    "reason": "Haber Toys \"R\" Us markasının yeniden yükselişini ele alırken şirketi geçmişteki önemli bir rekabet unsuru olarak anmaktadır.",
+    "impact": "neutral",
+    "summary": "İflas eden Toys \"R\" Us, yeni stratejiler ve küçük mağaza formatlarıyla piyasaya geri dönmektedir."
+   },
+   "GM-144692344": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Çinli otomobil üreticilerinin ABD pazarından uzak tutulması şirketi rekabet baskısından koruyarak iç pazardaki konumunu güçlendirir.",
+    "impact": "positive",
+    "summary": "Senato, Çinli otomobil üreticilerini uzun yıllar boyunca ABD pazarından uzak tutmak için oybirliğiyle karar aldı."
+   },
+   "GM-144783516": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haber tamamen Tesla hisselerinin değerlemesine ve gelecekteki projelerine odaklanmaktadır.",
+    "impact": "neutral",
+    "summary": "Tesla hisselerindeki son artış, yatırımcıların gelecekteki otonom sürüş yazılımı ve batarya projelerine odaklandığını gösteriyor."
+   },
+   "GM-144642405": {
+    "no": 3,
+    "relevance": "direct",
+    "reason": "Çinli elektrikli araçların ABD'ye girişinin engellenmesi, şirketin ucuz ithalat rekabetinden korunmasını sağlayacaktır.",
+    "impact": "positive",
+    "summary": "Temsilciler Meclisi, Çinli otomobil üreticilerini en az 2042'ye kadar ABD pazarının dışında tutacak bir tasarüyü onayladı."
+   },
+   "GM-144877115": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Honda ile 25 yıllık ortaklığın elektrikli araç anlaşmazlığı nedeniyle sona ermesi planlanmaktadır.",
+    "impact": "negative",
+    "summary": "Honda ve General Motors, elektrikli araç planları ve batarya tedariki konusundaki anlaşmazlıklar nedeniyle ortaklıklarını bitirmeyi planlıyor."
+   },
+   "UNH-144748119": {
+    "no": 1,
+    "relevance": "direct",
+    "reason": "Şirketin temettü ödemeleri ve hisse maliyetleri yatırımcılar için hesaplanmıştır.",
+    "impact": "neutral",
+    "summary": "Mevcut fiyatlarla ayda 1.000 dolar temettü elde etmek için UnitedHealth Group'tan yaklaşık 1.294 hisse gerekmektedir."
+   },
+   "UNH-144770297": {
+    "no": 2,
+    "relevance": "none",
+    "reason": "Haber genel olarak yapay zeka satış dalgasını ve Nasdaq-100 endeksindeki hareketleri ele almaktadır.",
+    "impact": "neutral",
+    "summary": "Yapay zeka odaklı satış dalgası Nasdaq-100 endeksini ayı piyasasının eşiğine getirmiştir."
+   },
+   "UNH-144833047": {
+    "no": 3,
+    "relevance": "none",
+    "reason": "Haber SCHD fonunun performansını incelemektedir.",
+    "impact": "neutral",
+    "summary": "SCHD fonundaki bazı varlıklar yıl başından beri S&P 500 endeksini geride bırakmıştır."
+   },
+   "UNH-144645068": {
+    "no": 4,
+    "relevance": "direct",
+    "reason": "Şirketin 2027 kazanç beklentisi ve devam eden mali zorlukları açıklanmıştır.",
+    "impact": "neutral",
+    "summary": "UnitedHealth 2027 yılı için Wall Street beklentilerinin üzerinde hisse başına en az 23.50 dolar kazanç öngörse de, gelir açığı ve Medicare soruşturması gibi risklerle karşı karşıyadır."
+   }
+  }
+ ]
+}

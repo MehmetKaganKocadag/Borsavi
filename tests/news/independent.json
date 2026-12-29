@@ -1,0 +1,242 @@
+[
+  {
+    "id": "MSFT-144847958",
+    "company": "Microsoft Corporation (MSFT)",
+    "headline": "Agentic Mail: Teamily AI Reinvents Email for Multi-User, Multi-Agent Collaboration in Business",
+    "summary": "Giving an AI agent an email address is easy. Getting an entire business to respond to and act on an email is a much harder problem. Today, Teamily AI, one of Silicon Valley's fastest-growing startups, introduces Agentic Mail, a new form of email designed for a world where people and AI agents communicate, collaborate, and work together. Instead of simply helping individuals manage an inbox, Agentic Mail connects customers, employees, and AI agents, automatically routing messages to the right peo",
+    "url": "https://finnhub.io/api/news?id=eb0248104a73c61bafb2d30c504e7e7c3a7a960a6f6b3a6410da62fc95941776",
+    "publishedAt": "2026-12-23T14:00:00.000Z",
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "MSFT-144863499",
+    "company": "Microsoft Corporation (MSFT)",
+    "headline": "Frontier Model Forum Developing AI Incident Reporting Framework, Likely To Launch Early Next Year: The Information",
+    "summary": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
+    "url": "https://finnhub.io/api/news?id=ab23642e94b9c3ea5a2970df3ed97e17037bf7ccd72985994839161cf74e9971",
+    "publishedAt": "2026-12-24T10:13:53.000Z",
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "MSFT-144886764",
+    "company": "Microsoft Corporation (MSFT)",
+    "headline": "Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown",
+    "summary": "Key TakeawaysAmazon, Alphabet, Microsoft, Meta and Oracle bought back $26. 4 billion of stock in the first nine months of 2026, down almost 75% from 2025, according to Deutsche Bank’s figures.",
+    "url": "https://finnhub.io/api/news?id=f19cf8e0962e3a4d252e7ce1bdb369b037884a7d560cb2156c5a53ebd94f0f63",
+    "publishedAt": "2026-12-26T12:20:19.000Z",
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "MSFT-144877354",
+    "company": "Microsoft Corporation (MSFT)",
+    "headline": "Why Is IREN Stock Surging Thursday?",
+    "summary": "IREN stock is rising Thursday as tech shares rally, but the AI infrastructure provider is still down about 65% in 2026.",
+    "url": "https://finnhub.io/api/news?id=baff8b8a94511ae7c108379c44566755d75968b2d3fe66038cd03fb71daae6ef",
+    "publishedAt": "2026-12-24T11:45:59.000Z",
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "DIS-144783352",
+    "company": "The Walt Disney Company (DIS)",
+    "headline": "College Sports Bill Heads to Trump's Desk — Could Nike Win While Disney, Fox and Comcast Face Higher TV Costs?",
+    "summary": "Trump&#39;s college sports bill could benefit Nike through national NIL rules while Disney, Fox and Comcast face higher broadcasting costs.",
+    "url": "https://finnhub.io/api/news?id=6ce9e2dc231098598cb53bda443d4ebb4ea46dd105104ae43c8956227ee35b2e",
+    "publishedAt": "2026-12-21T05:11:55.000Z",
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "DIS-144850456",
+    "company": "The Walt Disney Company (DIS)",
+    "headline": "Morgan Stanley Calls Disney Stock “AI-Safe” as Avengers: Doomsday Makes $1 Billion in 6 Days",
+    "summary": "Morgan Stanley just stamped Disney with a label few stocks earn, and a billion-dollar Marvel opening landed the same day. Behind the celebration sit weak reviews, a shrinking film slate, and a valuation that already moved.",
+    "url": "https://finnhub.io/api/news?id=14d5e74bec8b319c71815e9d848637906bc3697ed04fdd02f648dc99f18b8c4c",
+    "publishedAt": "2026-12-23T16:12:12.000Z",
+    "label": {
+      "relevance": "direct",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "DIS-144820341",
+    "company": "The Walt Disney Company (DIS)",
+    "headline": "Disney classified as an 'AI-safe' stock by Morgan Stanley",
+    "summary": "Disney (DIS) was labeled an AI-safe stock by Morgan Stanley analysts on Tuesday, who also anticipate a strong first half of 2027 for the media giant. Yahoo Finance's Brooke DiPalma and Julie Hyman discuss Disney's recent box-office performances.",
+    "url": "https://finnhub.io/api/news?id=fb2aac4acd1f2ecbd94cd4de35fe0e0c2afdf48b38946921cc76a724c278edd4",
+    "publishedAt": "2026-12-22T21:35:55.000Z",
+    "label": {
+      "relevance": "direct",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "DIS-144746741",
+    "company": "The Walt Disney Company (DIS)",
+    "headline": "Consumer spending on entertainment remains strong, says G Squared Private Wealth's Victoria Greene",
+    "summary": "Victoria Greene, G Squared Private Wealth CIO, joins 'The Exchange' to discuss why it's a huge fourth quarter for movie theaters.",
+    "url": "https://finnhub.io/api/news?id=3c4e3f8f2bbef39e33ad64600df826997e8e789093e88ed3b7a5611e1dd9fbdb",
+    "publishedAt": "2026-12-18T14:01:21.000Z",
+    "label": {
+      "relevance": "indirect",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "WMT-144747406",
+    "company": "Walmart Inc. (WMT)",
+    "headline": "Jerry Jones Plans Sanger Mixed-Use Project on 280 Acres",
+    "summary": "The I-35 corridor north of Denton just drew a marquee bet: 280 acres for a Jerry Jones mixed-use project in Sanger.",
+    "url": "https://finnhub.io/api/news?id=1cfb31f8df0175158f1d8716b5fe2aeeeb7379598266845f32efdb9811e3baee",
+    "publishedAt": "2026-12-18T17:55:41.000Z",
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "WMT-144897442",
+    "company": "Walmart Inc. (WMT)",
+    "headline": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants",
+    "summary": "Today's big story: The AI Build-Out.",
+    "url": "https://finnhub.io/api/news?id=fb6f0c53bc590c9cf62784e3548efb9b4c173cfc0c46bbe12018494ad7782c58",
+    "publishedAt": "2026-12-27T17:40:02.000Z",
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "WMT-144786063",
+    "company": "Walmart Inc. (WMT)",
+    "headline": "Symbotic Stock Has Tumbled—Why Is a Director Buying $3.2 Million in Shares?",
+    "summary": "Symbotic director Stephen Pagliuca bought $3.2 million in shares as institutional inflows top $812 million, even amid SoftBank selling and insider sales, while revenue and margins improve.",
+    "url": "https://finnhub.io/api/news?id=1cf4c088c9d98e8148994f7fcd04a129d1107cbb400826a7e2c9f22766f53a23",
+    "publishedAt": "2026-12-21T16:30:00.000Z",
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "WMT-144696232",
+    "company": "Walmart Inc. (WMT)",
+    "headline": "Why Toys “R” Us Is Suddenly Everywhere Again",
+    "summary": "Toys \"R\" Us went bankrupt, shut down 800+ stores, and vanished from American malls. Now it's opening 120 new ones. The Toys \"R\" Us comeback has less to do with toys than with who's actually running the stores. Tory takes a deep dive into the retail strategies behind the Toys \"R\" Us comeback.*Get the business comeback playbook:* https://clickhubspot.com/xdj2At its peak, Toys \"R\" Us sold about 1 in 5 toys in America from stores as big as 50,000 square feet. Competition from Walmart and Amazon, a battle with the FTC, a $6.6 billion leveraged buyout, and the 2008 financial crisis resulted in America's favorite toy store closing it's doors for good... or so it seemed.So how does a company that collapsed under its own debt, bankruptcy, and giant stores come back? Smaller footprints, shop-in-shops inside Macy's, and a surge of adult collectors passionate about Lego, with childless households now driving more than half of U.S. toy spending. Tory breaks down the brand-licensing playbook behind the revival, who is really running these new stores, and whether the comeback can survive Walmart, Target, and Amazon.Chapters:0:00 Toys R Us is back0:32 Toy kingdom2:48 Walmart strikes4:09 Caught rigging5:20 Amazon betrayal6:07 Debt bomb6:51 Game over7:31 Zombie brand8:02 Shrink or die9:07 Kidults and Lego11:26 The comeback12:21 Brand in disguise14:14 Will it last?Get the 5-minute newsletter keeping 2M+ innovators in the loop: https://thehustle.co/join-free-2",
+    "url": "https://finnhub.io/api/news?id=84d1ca60a1c1fb0d8e7c081ee1ce766e2dc67f4bd71f959af0fb025c40c247fa",
+    "publishedAt": "2026-12-17T20:33:12.000Z",
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "GM-144692344",
+    "company": "General Motors Company (GM)",
+    "headline": "Ford, GM and Tesla Stock Could Get a 16-Year Shield From Chinese Cars",
+    "summary": "The Senate just voted unanimously to wall off Chinese carmakers for years, yet one Detroit automaker may gain far more than its rivals. Before the House votes again, one price line decides whether the shield even matters.",
+    "url": "https://finnhub.io/api/news?id=f341021b7172144b00f6ad10f16dabb2c11643580ea6e6924cde92a431c95e13",
+    "publishedAt": "2026-12-17T15:08:16.000Z",
+    "label": {
+      "relevance": "direct",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "GM-144783516",
+    "company": "General Motors Company (GM)",
+    "headline": "What Must Be True To Buy Tesla Stock Now?",
+    "summary": "If you have been thinking about buying Tesla, Friday's jump of nearly 5% may make the decision feel urgent. It isn't about one day, though. In our view, at Friday's closing price you would be paying mostly for what Tesla is still building, from self-driving software to batteries for data centers. What its car business earns now counts for much less. So how much of that has to come true.",
+    "url": "https://finnhub.io/api/news?id=73cd183ce201356a6661bed06ee8be332a794c0d723d7c0eadf1b0b4bcde98f9",
+    "publishedAt": "2026-12-21T12:10:15.000Z",
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "GM-144642405",
+    "company": "General Motors Company (GM)",
+    "headline": "The House Voted to Keep Chinese Automakers Out “Until at Least 2042.” That’s Great News for Tesla and GM",
+    "summary": "Key TakeawaysThe House passed a bill that would keep Chinese automakers like BYD out of the US market until at least 2042, though it still needs the Senate and the president’s signature. That’s great news for Tesla (TSLA:NASDAQ), General Motors (GM:NASDAQ), Ford (F:NYSE) and Stellantis (STLA), which won’t have to price against cheap Chinese plug-ins at home.",
+    "url": "https://finnhub.io/api/news?id=e0b39955496fb6807c9db15a2e17957a52966aad5d93e9d84143f3e4cfdc23dd",
+    "publishedAt": "2026-12-16T14:21:18.000Z",
+    "label": {
+      "relevance": "direct",
+      "impact": "positive"
+    }
+  },
+  {
+    "id": "GM-144877115",
+    "company": "General Motors Company (GM)",
+    "headline": "3 ETFs For General Motors As Honda Split Reshapes The Choice",
+    "summary": "Owning General Motors directly means you feel every bump the business hits on its own, including what Simply Wall St flags as large one off items affecting results. A fund that owns General Motors alongside other companies spreads how much that kind of hit can move your portfolio, and also spreads out the upside if things go well for the car maker. Honda and General Motors are now planning to end their 25 year partnership after clashing over electric vehicle plans, including battery sourcing...",
+    "url": "https://finnhub.io/api/news?id=ff56d7506ae86e6f766f6f6fdfca09df44527908bd2c844bd3b92c433faec860",
+    "publishedAt": "2026-12-25T13:09:50.000Z",
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  },
+  {
+    "id": "UNH-144748119",
+    "company": "UnitedHealth Group Incorporated (UNH)",
+    "headline": "How Many Shares of CVS, Cigna or UnitedHealth Pay $1,000 a Month in Dividends?",
+    "summary": "Key TakeawaysAt today’s prices, $1,000 a month in dividends takes about 4,512 shares of CVS Health, 1,924 shares of Cigna Group or 1,294 shares of UnitedHealth Group. CVS Health is the cheapest at about $356,500, but its dividend hasn’t grown since early 2024, and the company plans to split in two by 2028.",
+    "url": "https://finnhub.io/api/news?id=a37d2095c286e2f098738a21678ec7e8939539b0da0ab09b7b1f2cf0e2353b82",
+    "publishedAt": "2026-12-19T19:50:51.000Z",
+    "label": {
+      "relevance": "direct",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "UNH-144770297",
+    "company": "UnitedHealth Group Incorporated (UNH)",
+    "headline": "5 Stocks Jim Cramer Changed His Mind About in 2026",
+    "summary": "The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered much of the day’s decline, but the questions behind the selling carried into December. Investors were trying to determine how much the rush to build data […]",
+    "url": "https://finnhub.io/api/news?id=0c4cab63fab3f54079ad714840ebcad9fd5adc685f1a003a33ee0264e37c99e1",
+    "publishedAt": "2026-12-20T16:43:53.000Z",
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "UNH-144833047",
+    "company": "UnitedHealth Group Incorporated (UNH)",
+    "headline": "The Winners Inside SCHD - December 2026",
+    "summary": "SCHDâs recent weakness makes surpassing its roughly 30% return in 2021 difficult; 43 holdings have outperformed SPY year to date.",
+    "url": "https://finnhub.io/api/news?id=cc6ad7b8f67eb54417bd83478ac914f243a76926e6b4933902f19fc80c6f6b4e",
+    "publishedAt": "2026-12-23T01:34:18.000Z",
+    "label": {
+      "relevance": "none",
+      "impact": "neutral"
+    }
+  },
+  {
+    "id": "UNH-144645068",
+    "company": "UnitedHealth Group Incorporated (UNH)",
+    "headline": "UnitedHealth Sees 2027 Earnings Above $23.50, Ahead of Wall Street",
+    "summary": "After a year of slashed forecasts, UnitedHealth is promising only minimums for 2027, and investors barely blinked. The real story sits in a revenue shortfall, a razor-thin margin, and a Medicare probe that a courtroom win did not close.",
+    "url": "https://finnhub.io/api/news?id=c4270f680445fd064f8b66cae4bfab95655059fad684d9970f9f18d205522429",
+    "publishedAt": "2026-12-16T18:25:16.000Z",
+    "label": {
+      "relevance": "direct",
+      "impact": "negative"
+    }
+  }
+]
